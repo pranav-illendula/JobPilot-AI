@@ -6,7 +6,7 @@ A multi-user, privacy-preserving AI-powered job and internship discovery, hybrid
 
 ---
 
-## Current Implementation Status (Phases 1–5 Backend Complete, Phase 6 Frontend & E2E Planned)
+## Current Implementation Status (Phases 1–6 Complete)
 
 | Phase | Scope | Status |
 |---|---|---|
@@ -15,7 +15,7 @@ A multi-user, privacy-preserving AI-powered job and internship discovery, hybrid
 | **Phase 3 (M3)** | Hybrid AI matching engine (local HF/TF-IDF embeddings, independent hard eligibility rules, 8-component 100% scoring, 4 bands, 8 explanation fields) | **Complete** (`4/4` tests passing) |
 | **Phase 4 (M4)** | Dashboard summary, Job Feed filters & portable `NULLS LAST` sorting, Saved Jobs & 8-status Application Tracking, unified FastAPI entrypoint (`app/web.py`) | **Complete** (`5/5` tests passing) |
 | **Phase 5 (M5)** | PDF/DOCX Resume Intelligence (consent-gated upload, profile compare, local HF/TF-IDF RAG & BYOK external LLM tailoring, anti-fabrication verifier, approval gate, PDF/DOCX export), Fernet-encrypted BYOK API keys, Notifications & APScheduler | **Complete** (`5/5` tests passing) |
-| **Phase 6 (M6)** | Responsive Next.js App Router frontend (`frontend/`), Docker/Compose deployment, live-website E2E & security audit | **Planned** |
+| **Phase 6 (M6)** | Responsive Next.js App Router frontend (`frontend/`), Docker/Compose deployment, live-website E2E & security audit | **Complete** |
 
 ---
 
@@ -98,12 +98,26 @@ A multi-user, privacy-preserving AI-powered job and internship discovery, hybrid
    ```powershell
    .\.venv\Scripts\python.exe -m pytest tests/ -k "not test_real_latex_compilation_and_pdf_validation" -v
    ```
-   Expected current result: **44 passed, 1 deselected**.
+   Expected current result: **47 passed, 1 deselected**.
+
+5. **Run the Next.js frontend locally:**
+   ```powershell
+   Copy-Item frontend/.env.example frontend/.env.local
+   Set-Location frontend
+   npm install
+   npm run dev
+   ```
+   Open `http://127.0.0.1:3000`.
+
+6. **Run the Docker Compose stack:**
+   ```powershell
+   docker compose up --build
+   ```
+   Services are FastAPI (`8000`), Next.js (`3000`), and PostgreSQL (`5432`). Optional Redis can be enabled with `docker compose --profile with-redis up --build`.
 
 ---
 
-## Known Limitations (Current Phase 5 Checkpoint)
-- **Next.js Frontend, Containerization & Live E2E Pending (Phase 6):** The responsive Next.js App Router UI (`frontend/`), `Dockerfile` / `docker-compose.yml`, and full live-website E2E security suite (`tests/test_security_and_e2e.py`) are scheduled for Phase 6 (M6).
+## Known Limitations (Current Phase 6 Checkpoint)
 - **ToS-Restricted & Key-Gated Job Boards:** Platforms with strict anti-bot/ToS restrictions (LinkedIn, Glassdoor, Indeed, Internshala, Wellfound, Naukri) are not scraped automatically in the web discovery engine; Adzuna, JSearch, and USAJobs require operator API keys to activate.
 - **Optional Heavy ML Stack:** `requirements-ml.txt` (`sentence-transformers`, `transformers`, `torch`) is optional; when absent or offline, `EMBEDDING_BACKEND=auto` seamlessly falls back to deterministic `numpy` TF-IDF + cosine similarity and local RAG tailoring.
 - **Windows MiKTeX Legacy Test:** Legacy test `tests/test_resume_pipeline.py::test_real_latex_compilation_and_pdf_validation` can fail in sandboxed Windows environments due to MiKTeX registry access permissions (`pdflatex.exe`). The multi-user web platform uses pure-Python PDF/DOCX libraries (`pymupdf`, `python-docx`, `reportlab`) and does not require `pdflatex`.

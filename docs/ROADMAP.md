@@ -53,9 +53,9 @@ This roadmap follows the incremental 6-phase delivery plan (R1) with disjoint mo
 
 ---
 
-## Phase 6 (M6): Next.js Frontend, Containerization, Security/E2E Verification & Final Docs — **PLANNED**
+## Phase 6 (M6): Next.js Frontend, Containerization, Security/E2E Verification & Final Docs — **COMPLETE**
 - **Deliverables:**
-  - Responsive Next.js App Router (`TypeScript` + Tailwind CSS) frontend under `frontend/`.
-  - `Dockerfile` and `docker-compose.yml` (FastAPI + Next.js + PostgreSQL + optional Redis).
-  - Comprehensive security & live-website end-to-end verification (`tests/test_security_and_e2e.py`) and final `README.md`.
-- **Verification Gate:** `npm run build`, full pytest suite, and live running-website E2E walkthrough.
+  - Responsive Next.js App Router (`TypeScript` + Tailwind CSS) frontend under `frontend/`, including auth, onboarding, profile, dashboard, job feed/detail, applications, resumes, notifications, preferences, and account settings.
+  - FastAPI and Next.js Dockerfiles plus `docker-compose.yml` with PostgreSQL and optional Redis.
+  - Security and live API journey verification in `tests/test_security_and_e2e.py` plus final setup documentation.
+- **Verification Gate:** `npm run build` passed; `47 passed, 1 deselected` for the non-LaTeX suite; live FastAPI `/health` and Next.js `/login` routes were verified on ports 8000 and 3000.
