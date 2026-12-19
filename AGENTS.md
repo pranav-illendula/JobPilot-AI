@@ -30,9 +30,9 @@
 
 ```markdown
 ### HANDOFF SNAPSHOT
-- **Last Updated:** 2026-12-19 18:18 IST
-- **Current Phase:** Wave 2 — Phase 2 (M2: Discovery) & Phase 3 (M3: Hybrid Matching)
-- **Overall Status:** Phase 1 COMPLETE & verified; Phase 2 & Phase 3 implementation files written and awaiting final verification gate.
+- **Last Updated:** 2026-12-19 18:22 IST
+- **Current Phase:** Ready for Wave 3 — Phase 4 (M4) & Phase 5 (M5)
+- **Overall Status:** Phases 1, 2 & 3 COMPLETE & verified (`34 passed, 1 deselected`); paused at GitHub checkpoint before Wave 3.
 
 #### What Was Completed
 - **Phase 1 (M1):**
@@ -40,21 +40,27 @@
   - Config & Deps: `.env.example`, `requirements.txt`, `requirements-ml.txt`.
   - Core & DB: `app/core/{config,constants,logging,rate_limit,security}.py`, `app/db/{base,models,session}.py` (21 tables).
   - Auth, Onboarding & Profile: `app/schemas/{auth,onboarding,profile}.py`, `app/services/{auth,onboarding,profile}_service.py`, `app/api/v1/{deps,auth,onboarding,profile}.py`.
-  - Verified Tests: `tests/test_auth_and_isolation.py` and `tests/test_onboarding_and_profile.py` (9/9 passing) + 12/12 legacy non-LaTeX tests passing.
-- **Phase 2 & Phase 3 (files present on disk; run pytest to confirm gate):**
-  - Connectors & Discovery: `app/connectors/{base,remotive,himalayas,greenhouse,lever,ashby,rss_feeds,key_gated_stubs,registry}.py`, `app/schemas/discovery.py`, `app/services/{job_normalizer,discovery_service}.py`, `app/api/v1/discovery.py`, `tests/test_connectors_and_discovery.py`.
-  - AI & Hybrid Matching: `app/ai/{embeddings,llm_gateway}.py`, `app/schemas/matching.py`, `app/services/{eligibility,matching}_service.py`, `app/api/v1/matching.py`, `tests/test_hybrid_matching.py`.
+  - Verified Tests: `tests/test_auth_and_isolation.py` (7/7) & `tests/test_onboarding_and_profile.py` (2/2) -> **9/9 passed**.
+- **Phase 2 (M2 — Modular Discovery):**
+  - Files: `app/connectors/{base,remotive,himalayas,greenhouse,lever,ashby,rss_feeds,key_gated_stubs,registry}.py`, `app/schemas/discovery.py`, `app/services/{job_normalizer,discovery_service}.py`, `app/api/v1/discovery.py`, `tests/test_connectors_and_discovery.py`.
+  - Verified Tests: `tests/test_connectors_and_discovery.py` -> **7/7 passed**.
+- **Phase 3 (M3 — Hybrid AI Matching):**
+  - Files: `app/ai/{embeddings,llm_gateway}.py`, `app/schemas/matching.py`, `app/services/{eligibility,matching}_service.py`, `app/api/v1/matching.py`, `tests/test_hybrid_matching.py`.
+  - Verified Tests: `tests/test_hybrid_matching.py` -> **4/4 passed**.
+- **Checkpoint Docs & Combined Verification:**
+  - Updated `docs/ROADMAP.md` and `README.md` for Phases 1–3 completion.
+  - Combined test suite (`.\.venv\Scripts\python.exe -m pytest tests/ -k "not test_real_latex_compilation_and_pdf_validation" -v`): **34 passed, 1 deselected**.
 
-#### Exact Next Steps for Next Agent
-1. Run the Phase 2 & Phase 3 test suites first:
-   - `.\.venv\Scripts\python.exe -m pytest tests/test_connectors_and_discovery.py tests/test_hybrid_matching.py`
-   - Also run regression check: `.\.venv\Scripts\python.exe -m pytest tests/test_auth_and_isolation.py tests/test_onboarding_and_profile.py`
-2. If Phase 2 & 3 tests pass, mark Phases 2 and 3 `[x] COMPLETE` in Section 3 below, update `README.md` / `.env.example` if needed, and pause for the user's GitHub checkpoint before starting Phase 4.
-3. Begin **Phase 4 (M4)** (Dashboard, Job Feed, Saved Jobs, Application Tracking, `app/web.py`) followed by **Phase 5 (M5)** (Resume Intelligence, BYOK API Keys, Notifications, Scheduler) and **Phase 6 (M6)** (Next.js Frontend, Docker, Security/E2E tests, final `README.md`).
+#### Exact Next Steps for Next Agent (Wave 3)
+1. After the user reviews/commits/pushes the Phases 1–3 checkpoint to GitHub (`origin`: `https://github.com/pranav-illendula/JobPilot-AI`), begin **Wave 3**:
+   - **Phase 4 (M4):** Implement `app/schemas/{jobs,applications}.py`, `app/services/{job_feed_service,application_service}.py`, `app/api/v1/{jobs,dashboard,applications,router}.py`, `app/web.py`, and `tests/test_feed_and_applications.py`.
+   - **Phase 5 (M5):** Implement `app/schemas/{resumes,notifications}.py`, `app/services/{resume_parser_service,resume_tailor_service,resume_export_service,api_key_service,notification_service,scheduler_service}.py`, `app/api/v1/{resumes,settings,notifications}.py`, `tests/test_resume_intelligence.py`, and `tests/test_notifications_and_scheduler.py`.
+2. Run verification gates for M4 & M5, update `docs/ROADMAP.md`, `README.md`, and `AGENTS.md`, and pause for the Wave 3 GitHub checkpoint before **Phase 6 (M6)** (Next.js frontend, Docker, security & live-website E2E tests).
 
 #### Known Environment Quirks & Constraints
 - Legacy test `tests/test_resume_pipeline.py::test_real_latex_compilation_and_pdf_validation` fails in sandboxed Windows environments because MiKTeX `pdflatex.exe` hits a Windows registry access-denied error; this is an environment issue unrelated to the web platform.
-- Default embeddings/RAG must work offline at `$0/month` (`EMBEDDING_BACKEND=auto` with local `sentence-transformers/all-MiniLM-L6-v2` and deterministic `numpy` TF-IDF fallback). External LLM tailoring is strictly opt-in via user-supplied API key (`user_api_keys`, Fernet-encrypted).
+- Default embeddings/RAG run offline at `$0/month` (`EMBEDDING_BACKEND=auto` with local `sentence-transformers/all-MiniLM-L6-v2` and deterministic `numpy` TF-IDF fallback; `requirements-ml.txt` is optional). External LLM tailoring is strictly opt-in via user-supplied API key (`user_api_keys`, Fernet-encrypted).
+- Key-gated (`Adzuna`, `JSearch`, `USAJobs`) and ToS-restricted boards (`LinkedIn`, `Glassdoor`, `Indeed`, `Internshala`, `Wellfound`, `Naukri`) remain disabled unless official API keys are configured.
 ```
 
 ---
@@ -75,35 +81,43 @@
 ---
 
 ### Phase 2 (M2): Modular Job Discovery Engine
-- **Status:** `[~] IN PROGRESS (Code written; run verification gate)`
+- **Status:** `[x] COMPLETE`
 - **Scope & Deliverables:**
   - `app/connectors/base.py`: `BaseConnector` respecting `robots.txt`, rate limits, retries, timeouts, and `MockTransport` support for deterministic testing.
-  - Free public/unauthenticated connectors: `remotive.py`, `himalayas.py`, `greenhouse.py`, `lever.py`, `ashby.py`, `rss_feeds.py`.
-  - Key-gated pluggable stubs: `key_gated_stubs.py` (clearly marked unconfigured/unavailable without fabricating data) + `registry.py`.
+  - Free public/unauthenticated connectors: `app/connectors/remotive.py`, `himalayas.py`, `greenhouse.py`, `lever.py`, `ashby.py`, `rss_feeds.py`.
+  - Key-gated pluggable stubs: `app/connectors/key_gated_stubs.py` (disabled unless API keys are configured, never fabricating data) + `app/connectors/registry.py`.
   - `app/services/job_normalizer.py`: Standard job schema normalization (unknown fields marked `"Unavailable"` / `None`), multi-currency normalization, 16-domain classification, fraud screening.
   - `app/services/discovery_service.py`: Candidate-query search, SSRF-safe URL liveness verification, stale listing refresh & expiry detection, cross-source deduplication (preferring official ATS sources), fault isolation so one failing connector never breaks discovery.
   - `app/schemas/discovery.py` & `app/api/v1/discovery.py`: `POST /api/v1/discovery/run`, `GET /api/v1/discovery/sources`.
-- **Verification Gate:** `tests/test_connectors_and_discovery.py`.
+  - Docs updated: `docs/ROADMAP.md` and `README.md`.
+- **Verification Gate:**
+  - `.\.venv\Scripts\python.exe -m pytest tests/test_connectors_and_discovery.py -v` -> **7/7 passed**.
+  - Combined suite: `.\.venv\Scripts\python.exe -m pytest tests/ -k "not test_real_latex_compilation_and_pdf_validation" -v` -> **34 passed, 1 deselected**.
+- **Known Limitations:** Key-gated aggregators (`Adzuna`, `JSearch`, `USAJobs`) and ToS-restricted boards (`LinkedIn`, `Glassdoor`, `Indeed`, `Internshala`, `Wellfound`, `Naukri`) remain disabled without official API keys.
 - **Phase-End Update Checklist:**
-  - [ ] Confirm `tests/test_connectors_and_discovery.py` passes.
-  - [ ] Update `README.md` and `.env.example` with any discovery env vars/limitations.
-  - [ ] Update Section 2 Handoff Snapshot before starting Phase 4.
+  - [x] Confirm `tests/test_connectors_and_discovery.py` passes (`7/7`).
+  - [x] Update `README.md`, `docs/ROADMAP.md`, and `.env.example` with discovery env vars/limitations.
+  - [x] Update Section 2 Handoff Snapshot before starting Phase 4.
 
 ---
 
 ### Phase 3 (M3): Hybrid AI Matching Engine & Embeddings Abstraction
-- **Status:** `[~] IN PROGRESS (Code written; run verification gate)`
+- **Status:** `[x] COMPLETE`
 - **Scope & Deliverables:**
   - `app/ai/embeddings.py`: `EMBEDDING_BACKEND=auto|hf|tfidf` — local Hugging Face `all-MiniLM-L6-v2` with deterministic `numpy` TF-IDF + cosine similarity offline fallback.
   - `app/ai/llm_gateway.py`: Local RAG + optional user-supplied API key gateway (Gemini / OpenAI / Anthropic) with PII minimization before external calls.
   - `app/services/eligibility_service.py`: Deterministic hard eligibility rules (location restrictions, work authorization, mandatory qualifications, mandatory experience, other explicit rules) surfaced independently of weighted score.
   - `app/services/matching_service.py`: Exact 100% weights (Technical skills 25%, Domain relevance 20%, Experience & eligibility 15%, Location & work mode 15%, Compensation 10%, Education 5%, Availability & duration 5%, Organization preferences 5%), bands (85–100 Excellent, 75–84 Strong, 55–74 Stretch, <55 Low relevance), and all 8 required explanation fields (overall score, why matched, matching skills, missing skills, eligibility assessment, fresher suitability, potential concerns, recommended preparation). Does not reject roles solely for missing preferred skills.
-  - `app/schemas/matching.py` & `app/api/v1/matching.py`.
-- **Verification Gate:** `tests/test_hybrid_matching.py`.
+  - `app/schemas/matching.py`, `app/api/v1/matching.py`, and `tests/test_hybrid_matching.py`.
+  - Docs updated: `docs/ROADMAP.md` and `README.md`.
+- **Verification Gate:**
+  - `.\.venv\Scripts\python.exe -m pytest tests/test_hybrid_matching.py -v` -> **4/4 passed**.
+  - Combined suite: `.\.venv\Scripts\python.exe -m pytest tests/ -k "not test_real_latex_compilation_and_pdf_validation" -v` -> **34 passed, 1 deselected**.
+- **Known Limitations:** Heavy ML packages (`requirements-ml.txt`) are optional and not installed by default (falls back deterministically to `numpy` TF-IDF offline); Phases 4–6 (Feed/App tracking, Resume Intelligence, Notifications, Frontend) are not yet built; legacy Windows MiKTeX test fails under sandbox registry permissions.
 - **Phase-End Update Checklist:**
-  - [ ] Confirm `tests/test_hybrid_matching.py` passes.
-  - [ ] Verify hard-eligibility failure is never hidden by high weighted score.
-  - [ ] Update Section 2 Handoff Snapshot before starting Phase 4.
+  - [x] Confirm `tests/test_hybrid_matching.py` passes (`4/4`).
+  - [x] Verify hard-eligibility failure is never hidden by high weighted score.
+  - [x] Update Section 2 Handoff Snapshot before starting Phase 4.
 
 ---
 
