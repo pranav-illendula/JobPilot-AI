@@ -22,7 +22,7 @@ export default function ProfilePage() {
   if (!profile) return <AppShell><div className="muted">Loading profile...</div></AppShell>;
   return (
     <AppShell>
-      <div className="flex justify-between items-end mb-6"><div><h1 className="text-2xl font-black">Profile</h1><p className="muted text-sm mt-1">Edit candidate information used for matching.</p></div><button className="btn primary" onClick={save}>Save changes</button></div>
+      <div className="flex justify-between items-end mb-8 border-b border-[var(--line)] pb-6"><div><div className="eyebrow">Candidate record</div><h1 className="display mt-2 text-5xl">Profile</h1></div><button className="btn accent" onClick={save}>Save changes</button></div>
       {error && <div className="toast-error mb-5">{error}</div>}
       {saved && <div className="mb-5 rounded-lg border border-green-200 bg-green-50 p-3 text-green-800 text-sm">Profile saved.</div>}
       <div className="card p-6 grid md:grid-cols-2 gap-5">

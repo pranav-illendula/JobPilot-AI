@@ -1,0 +1,6755 @@
+{
+  "metadata": {
+    "description": "Merged official NIRF India Rankings and JoSAA participating institute names; records retain source and publication year.",
+    "captured_on": "2026-12-19",
+    "sources": [
+      {
+        "name": "NIRF India Rankings 2024",
+        "url": "https://www.nirfindia.org/Rankings/2024/Ranking.html",
+        "categories": [
+          "Engineering",
+          "University",
+          "College",
+          "Overall",
+          "Management"
+        ]
+      },
+      {
+        "name": "JoSAA Participating Institutes 2026",
+        "url": "https://josaa.nic.in/participating-institutes/",
+        "listing_url": "https://josaa.admissions.nic.in/applicant/seatmatrix/instituteview.aspx"
+      }
+    ],
+    "coverage_note": "These are published NIRF category ranking entries plus JoSAA 2026 participating institutes; this is not an exhaustive register of every Indian institution. Candidates can enter an unlisted institution manually."
+  },
+  "institutions": [
+    {
+      "name": "A.P.C. Mahalaxmi College for Women",
+      "city": "Thoothukkudi",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 78
+        }
+      ]
+    },
+    {
+      "name": "Acharya Nagarjuna University",
+      "city": "Guntur",
+      "state": "Andhra Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 59
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 97
+        }
+      ]
+    },
+    {
+      "name": "Acharya Narendra Dev College",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 18
+        }
+      ]
+    },
+    {
+      "name": "Alagappa Government Arts College",
+      "city": "Karaikudi",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 76
+        }
+      ]
+    },
+    {
+      "name": "Alagappa University",
+      "city": "Karaikudi",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 47
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 76
+        }
+      ]
+    },
+    {
+      "name": "Aligarh Muslim University",
+      "city": "Aligarh",
+      "state": "Uttar Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 33
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 8
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 16
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 70
+        }
+      ]
+    },
+    {
+      "name": "All India Institute of Medical Sciences Delhi",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "name": "All India Institute of Medical Sciences Jodhpur",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 83
+        }
+      ]
+    },
+    {
+      "name": "All India Institute of Medical Sciences Patna",
+      "city": "Patna",
+      "state": "Bihar",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 99
+        }
+      ]
+    },
+    {
+      "name": "All India Institute of Medical Sciences Rishikesh",
+      "city": "Rishikesh",
+      "state": "Uttarakhand",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 74
+        }
+      ]
+    },
+    {
+      "name": "Alliance University",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 71
+        }
+      ]
+    },
+    {
+      "name": "Amity University",
+      "city": "Gautam Budh Nagar",
+      "state": "Uttar Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 30
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 32
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 49
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 29
+        }
+      ]
+    },
+    {
+      "name": "Amrita Vishwa Vidyapeetham",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 23
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 7
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 18
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 28
+        }
+      ]
+    },
+    {
+      "name": "Andhra University",
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 25
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 41
+        }
+      ]
+    },
+    {
+      "name": "Anna University",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 14
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 13
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 20
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 69
+        }
+      ]
+    },
+    {
+      "name": "Assam University, Silchar",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 83
+        }
+      ]
+    },
+    {
+      "name": "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 57
+        }
+      ]
+    },
+    {
+      "name": "Atal Bihari Vajpayee Indian Institute of Information Technology and Management",
+      "city": "Gwalior",
+      "state": "Madhya Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 85
+        }
+      ]
+    },
+    {
+      "name": "Atma Ram Sanatan Dharm College",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "name": "AU College of Engineering (A)",
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 90
+        }
+      ]
+    },
+    {
+      "name": "Avinashilingam Institute for Home Science and Higher Education for Women",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 98
+        }
+      ]
+    },
+    {
+      "name": "Ayya Nadar Janaki Ammal College",
+      "city": "Sivakasi",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 63
+        }
+      ]
+    },
+    {
+      "name": "Babasaheb Bhimrao Ambedkar University",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 33
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 58
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 86
+        }
+      ]
+    },
+    {
+      "name": "Banaras Hindu University",
+      "city": "Varanasi",
+      "state": "Uttar Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 5
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 11
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 48
+        }
+      ]
+    },
+    {
+      "name": "Banasthali Vidyapith",
+      "city": "Banasthali",
+      "state": "Rajasthan",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 78
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 67
+        }
+      ]
+    },
+    {
+      "name": "Bangalore University",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 81
+        }
+      ]
+    },
+    {
+      "name": "Bethune College",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 91
+        }
+      ]
+    },
+    {
+      "name": "Bharath Institute of Higher Education and Research",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 73
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 91
+        }
+      ]
+    },
+    {
+      "name": "Bharathiar University",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 26
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 44
+        }
+      ]
+    },
+    {
+      "name": "Bharathidasan Institute of Management",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 94
+        }
+      ]
+    },
+    {
+      "name": "Bharathidasan University",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 36
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 55
+        }
+      ]
+    },
+    {
+      "name": "Bharati Vidyapeeth",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 78
+        }
+      ]
+    },
+    {
+      "name": "Bhaskaracharya College of Applied Sciences",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 27
+        }
+      ]
+    },
+    {
+      "name": "Birla Institute of Management Technology",
+      "city": "Greater Noida",
+      "state": "Uttar Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 64
+        }
+      ]
+    },
+    {
+      "name": "Birla Institute of Technology",
+      "city": "Ranchi",
+      "state": "Jharkhand",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 48
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 82
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 90
+        }
+      ]
+    },
+    {
+      "name": "Birla Institute of Technology and Science, Pilani",
+      "city": "Pilani",
+      "state": "Rajasthan",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 20
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 19
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 23
+        }
+      ]
+    },
+    {
+      "name": "Birla Institute of Technology, Deoghar Off-Campus",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 118
+        }
+      ]
+    },
+    {
+      "name": "Birla Institute of Technology, Mesra, Ranchi",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 84
+        }
+      ]
+    },
+    {
+      "name": "Birla Institute of Technology, Patna Off-Campus",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 119
+        }
+      ]
+    },
+    {
+      "name": "Bishop Heber College",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 33
+        }
+      ]
+    },
+    {
+      "name": "Bishop Moore College",
+      "city": "Alappuzha",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 62
+        }
+      ]
+    },
+    {
+      "name": "BML Munjal University",
+      "city": "Gurgaon",
+      "state": "Haryana",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 83
+        }
+      ]
+    },
+    {
+      "name": "C.V. Raman Global University, Odisha",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 96
+        }
+      ]
+    },
+    {
+      "name": "Calcutta University",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 18
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 26
+        }
+      ]
+    },
+    {
+      "name": "Calicut University",
+      "city": "Malappuram",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 89
+        }
+      ]
+    },
+    {
+      "name": "Central institute of Technology Kokrajar, Assam",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 104
+        }
+      ]
+    },
+    {
+      "name": "Central University of Haryana",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 117
+        }
+      ]
+    },
+    {
+      "name": "Central University of Jammu",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 115
+        }
+      ]
+    },
+    {
+      "name": "Central University of Karnataka",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 131
+        }
+      ]
+    },
+    {
+      "name": "Central University of Punjab",
+      "city": "Bathinda",
+      "state": "Punjab",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 83
+        }
+      ]
+    },
+    {
+      "name": "Central University of Punjab, Bathinda",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 138
+        }
+      ]
+    },
+    {
+      "name": "Central University of Rajasthan, Rajasthan",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 107
+        }
+      ]
+    },
+    {
+      "name": "Central University of Tamil Nadu",
+      "city": "Tiruvarur",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 99
+        }
+      ]
+    },
+    {
+      "name": "Chandigarh University",
+      "city": "Mohali",
+      "state": "Punjab",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 32
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 20
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 32
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 36
+        }
+      ]
+    },
+    {
+      "name": "Chettinad Academy of Research and Education",
+      "city": "Kelambakkam, Chengalpattu District",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 79
+        }
+      ]
+    },
+    {
+      "name": "Chhattisgarh Swami Vivekanada Technical University, Bhilai (CSVTU Bhilai)",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 112
+        }
+      ]
+    },
+    {
+      "name": "Chitkara University",
+      "city": "Rajpura",
+      "state": "Punjab",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 94
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 90
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 54
+        }
+      ]
+    },
+    {
+      "name": "Christ University",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 93
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 60
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 90
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 60
+        }
+      ]
+    },
+    {
+      "name": "CMS College Kottayam",
+      "city": "Kottayam",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 92
+        }
+      ]
+    },
+    {
+      "name": "Cochin University of Science and Technology",
+      "city": "Cochin",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 34
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 51
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 81
+        }
+      ]
+    },
+    {
+      "name": "COEP Technological University",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 77
+        }
+      ]
+    },
+    {
+      "name": "CU Jharkhand",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 122
+        }
+      ]
+    },
+    {
+      "name": "Datta Meghe Institute of Higher Education and Research",
+      "city": "Wardha",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 42
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 71
+        }
+      ]
+    },
+    {
+      "name": "Daulat Ram College",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 72
+        }
+      ]
+    },
+    {
+      "name": "Deen Dayal Upadhyaya College",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 26
+        }
+      ]
+    },
+    {
+      "name": "Defence Institute of Advanced Technology",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 63
+        }
+      ]
+    },
+    {
+      "name": "Delhi College of Arts and Commerce",
+      "city": "South West",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 97
+        }
+      ]
+    },
+    {
+      "name": "Delhi Technological University",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 27
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 48
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 66
+        }
+      ]
+    },
+    {
+      "name": "Deshbandhu College",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 16
+        }
+      ]
+    },
+    {
+      "name": "Dhanalakshmi Srinivasan College of Arts and Science for Women",
+      "city": "Perambalur",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 44
+        }
+      ]
+    },
+    {
+      "name": "Dr. B R Ambedkar National Institute of Technology Jalandhar",
+      "city": "Jalandhar",
+      "state": "Punjab",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 58
+        }
+      ]
+    },
+    {
+      "name": "Dr. B R Ambedkar National Institute of Technology, Jalandhar",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 25
+        }
+      ]
+    },
+    {
+      "name": "Dr. D. Y. Patil Vidyapeeth",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 44
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 63
+        }
+      ]
+    },
+    {
+      "name": "Dr. N. G. P. Arts and Science College",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 75
+        }
+      ]
+    },
+    {
+      "name": "Dr. S. N. S. Rajalakshmi College of Arts and Science",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 94
+        }
+      ]
+    },
+    {
+      "name": "Dyal Singh College",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 34
+        }
+      ]
+    },
+    {
+      "name": "Ethiraj College for Women",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 79
+        }
+      ]
+    },
+    {
+      "name": "Fergusson College (Autonomous)",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 45
+        }
+      ]
+    },
+    {
+      "name": "Fore School of Management",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 53
+        }
+      ]
+    },
+    {
+      "name": "G.B. Pant Universtiy of Agriculture and Technology",
+      "city": "Pantnagar",
+      "state": "Uttarakhand",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 88
+        }
+      ]
+    },
+    {
+      "name": "Galgotias University",
+      "city": "Gautam Budh Nagar",
+      "state": "Uttar Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 98
+        }
+      ]
+    },
+    {
+      "name": "Gargi College",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 31
+        }
+      ]
+    },
+    {
+      "name": "Gati Shakti Vishwavidyalaya, Vadodara",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 121
+        }
+      ]
+    },
+    {
+      "name": "Gauhati University",
+      "city": "Guwahati",
+      "state": "Assam",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 40
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 57
+        }
+      ]
+    },
+    {
+      "name": "Ghani Khan Choudhary Institute of Engineering and Technology, Malda, West Bengal",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 106
+        }
+      ]
+    },
+    {
+      "name": "Goa Institute of Management",
+      "city": "Sanquelim",
+      "state": "Goa",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 37
+        }
+      ]
+    },
+    {
+      "name": "Goswami Ganesh Dutta S.D. College",
+      "city": "Chandigarh",
+      "state": "Chandigarh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 70
+        }
+      ]
+    },
+    {
+      "name": "Government Arts College",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 67
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 96
+        }
+      ]
+    },
+    {
+      "name": "Government Institute of Science, Nagpur",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 64
+        }
+      ]
+    },
+    {
+      "name": "Government Victoria College",
+      "city": "Palakkad",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 84
+        }
+      ]
+    },
+    {
+      "name": "Govt Home Science College",
+      "city": "Chandigarh",
+      "state": "Chandigarh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 51
+        }
+      ]
+    },
+    {
+      "name": "Govt. College for Women, Thiruvananthapuram",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 49
+        }
+      ]
+    },
+    {
+      "name": "Graphic Era University",
+      "city": "Dehradun",
+      "state": "Uttarakhand",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 52
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 52
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 79
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 59
+        }
+      ]
+    },
+    {
+      "name": "Great Lakes Institute of Management",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 34
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 52
+        }
+      ]
+    },
+    {
+      "name": "Gujarat University",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 76
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 94
+        }
+      ]
+    },
+    {
+      "name": "Guru Gobind Singh Indraprastha University",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 89
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 80
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 65
+        }
+      ]
+    },
+    {
+      "name": "Guru Nanak College",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 89
+        }
+      ]
+    },
+    {
+      "name": "Gurukula Kangri Vishwavidyalaya, Haridwar",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 85
+        }
+      ]
+    },
+    {
+      "name": "Hans Raj College",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 12
+        }
+      ]
+    },
+    {
+      "name": "Hindu College",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "name": "Holy Cross College, Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 41
+        }
+      ]
+    },
+    {
+      "name": "Homi Bhabha National Institute",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 16
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 27
+        }
+      ]
+    },
+    {
+      "name": "ICFAI Foundation for Higher Education, Hyderabad",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 39
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Carpet Technology, Bhadohi",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 86
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Engineering Science and Technology, Shibpur",
+      "city": "Howrah",
+      "state": "West Bengal",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 56
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 49
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Foreign Trade",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Handloom Technology(IIHT), Varanasi",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 111
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Handloom Technology, Salem",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 120
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology (IIIT) Nagpur",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 75
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology (IIIT) Pune",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 76
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology (IIIT) Ranchi",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 74
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology (IIIT), Sri City, Chittoor",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 63
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology (IIIT)Kota, Rajasthan",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 58
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology Allahabad",
+      "city": "Prayagraj",
+      "state": "Uttar Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 87
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology Bhagalpur",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 77
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology Bhopal",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 78
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 72
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology Guwahati",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 59
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology Lucknow",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 70
+        }
+      ]
+    },
+    {
+      "name": "INDIAN INSTITUTE OF INFORMATION TECHNOLOGY SENAPATI MANIPUR",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 68
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology Surat",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 79
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology Tiruchirappalli",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 69
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology(IIIT) Dharwad",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 71
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology(IIIT) Kalyani, West Bengal",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 60
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology(IIIT) Kilohrad, Sonepat, Haryana",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 61
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology(IIIT) Kottayam",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 73
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology(IIIT) Una, Himachal Pradesh",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 62
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology(IIIT), Vadodara, Gujrat",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 64
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology, Agartala",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 80
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology, Allahabad",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 65
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 66
+        }
+      ]
+    },
+    {
+      "name": "Indian institute of information technology, Raichur, Karnataka",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 81
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Information Technology, Vadodara International Campus Diu (IIITVICD)",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 82
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Ahmedabad",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Amritsar",
+      "city": "Amritsar",
+      "state": "Punjab",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 47
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Bangalore",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Bodh Gaya",
+      "city": "Gaya",
+      "state": "Bihar",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 33
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Calcutta",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Indore",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Jammu (IIMJ)",
+      "city": "Jammu",
+      "state": "Jammu and Kashmir",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 42
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Kashipur",
+      "city": "Kashipur",
+      "state": "Uttarakhand",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 23
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Kozhikode",
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Lucknow",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Mumbai",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Nagpur",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 31
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Raipur",
+      "city": "Raipur",
+      "state": "Chhattisgarh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 14
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Ranchi",
+      "city": "Ranchi",
+      "state": "Jharkhand",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 17
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Rohtak",
+      "city": "Rohtak",
+      "state": "Haryana",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 12
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Sambalpur",
+      "city": "Sambalpur",
+      "state": "Odisha",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 50
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Shillong",
+      "city": "Shillong",
+      "state": "Meghalaya",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 24
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Sirmaur",
+      "city": "Sirmaur",
+      "state": "Himachal Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 57
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 27
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Udaipur",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 22
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Management Visakhapatnam",
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 26
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Science Education and Research Bhopal",
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 78
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Science Education and Research Kolkata",
+      "city": "Mohanpur",
+      "state": "West Bengal",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 61
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Science Education and Research Mohali",
+      "city": "Mohali",
+      "state": "Punjab",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 64
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Science Education and Research Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 42
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Science, Bangalore",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 24
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Science, Bengaluru",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 1
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Space Science and Technology",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 51
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology (Banaras Hindu University) Varanasi",
+      "city": "Varanasi",
+      "state": "Uttar Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 10
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 30
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology (BHU) Varanasi",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 16
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology (Indian School of Mines) Dhanbad",
+      "city": "Dhanbad",
+      "state": "Jharkhand",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 15
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 35
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 46
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology (ISM) Dhanbad",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 14
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Bhilai",
+      "city": "Raipur",
+      "state": "Chhattisgarh",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 18
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 73
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Bhubaneswar",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 1
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 54
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Bombay",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 2
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 3
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 3
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Delhi",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 4
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 2
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 4
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Dharwad",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 23
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Gandhinagar",
+      "city": "Gandhinagar",
+      "state": "Gujarat",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 11
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 18
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 29
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Goa",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 19
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Guwahati",
+      "city": "Guwahati",
+      "state": "Assam",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 17
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 7
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Hyderabad",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 7
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 8
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 12
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Indore",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 5
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 16
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 33
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Jammu",
+      "city": "Jammu",
+      "state": "Jammu and Kashmir",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 22
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 62
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Jodhpur",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 8
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 28
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 68
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Kanpur",
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 9
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 4
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 5
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 29
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Kharagpur",
+      "city": "Kharagpur",
+      "state": "West Bengal",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 6
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 5
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 6
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 19
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Madras",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 10
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 1
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 1
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 16
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Mandi",
+      "city": "Mandi",
+      "state": "Himachal Pradesh",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 3
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 31
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 72
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Palakkad",
+      "city": "Palakkad",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 20
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 64
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Patna",
+      "city": "Patna",
+      "state": "Bihar",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 12
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 34
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 73
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Roorkee",
+      "city": "Roorkee",
+      "state": "Uttarakhand",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 13
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 6
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 8
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 18
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Ropar",
+      "city": "Rupnagar",
+      "state": "Punjab",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 15
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 22
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 48
+        }
+      ]
+    },
+    {
+      "name": "Indian Institute of Technology Tirupati",
+      "city": "YERPEDU",
+      "state": "Andhra Pradesh",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 21
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 61
+        }
+      ]
+    },
+    {
+      "name": "Indian Statistical Institute, Kolkata",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 75
+        }
+      ]
+    },
+    {
+      "name": "Indraprastha Institute of Information Technology",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 85
+        }
+      ]
+    },
+    {
+      "name": "Institute of Chemical Technology",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 41
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 35
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 56
+        }
+      ]
+    },
+    {
+      "name": "Institute of Chemical Technology, Mumbai: Indian Oil Odisha Campus, Bhubaneswar",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 113
+        }
+      ]
+    },
+    {
+      "name": "Institute of Engineering and Technology, Dr. H. S. Gour University. Sagar (A Central University)",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 116
+        }
+      ]
+    },
+    {
+      "name": "Institute of Infrastructure, Technology, Research and Management-Ahmedabad",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 87
+        }
+      ]
+    },
+    {
+      "name": "Institute of Management Technology",
+      "city": "Ghaziabad",
+      "state": "Uttar Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 35
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 97
+        }
+      ]
+    },
+    {
+      "name": "Institute of Rural Management Anand (IRMA)",
+      "city": "Anand",
+      "state": "Gujarat",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 49
+        }
+      ]
+    },
+    {
+      "name": "International Institute of Information Technology Bangalore",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 74
+        }
+      ]
+    },
+    {
+      "name": "International Institute of Information Technology Hyderabad",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 47
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 74
+        }
+      ]
+    },
+    {
+      "name": "International Institute of Information Technology, Bhubaneswar",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 103
+        }
+      ]
+    },
+    {
+      "name": "International Institute of Information Technology, Naya Raipur",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 99
+        }
+      ]
+    },
+    {
+      "name": "International Management Institute",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 40
+        }
+      ]
+    },
+    {
+      "name": "International Management Institute, Bhubaneswar",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 61
+        }
+      ]
+    },
+    {
+      "name": "International Management Institute, Kolkata",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 56
+        }
+      ]
+    },
+    {
+      "name": "Islamic University of Science and Technology Kashmir",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 128
+        }
+      ]
+    },
+    {
+      "name": "J.K. Institute of Applied Physics & Technology, Department of Electronics & Communication, University of Allahabad- Allahabad",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 89
+        }
+      ]
+    },
+    {
+      "name": "Jadavpur University",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 12
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 9
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 17
+        }
+      ]
+    },
+    {
+      "name": "Jagan Institute of Management Studies Technical Campus",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 87
+        }
+      ]
+    },
+    {
+      "name": "Jain University, Bangalore",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 95
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 65
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 77
+        }
+      ]
+    },
+    {
+      "name": "Jaipuria Institute of Management",
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 45
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 75
+        }
+      ]
+    },
+    {
+      "name": "Jaipuria Institute of Management, Lucknow",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 72
+        }
+      ]
+    },
+    {
+      "name": "Jamal Mohamed College, Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 59
+        }
+      ]
+    },
+    {
+      "name": "Jamia Hamdard",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 40
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 62
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 78
+        }
+      ]
+    },
+    {
+      "name": "Jamia Millia Islamia",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 24
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 3
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 13
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 25
+        }
+      ]
+    },
+    {
+      "name": "Jawaharlal Institute of Post Graduate Medical Education and Research",
+      "city": "Puducherry",
+      "state": "Pondicherry",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 39
+        }
+      ]
+    },
+    {
+      "name": "Jawaharlal Nehru Technological University",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 88
+        }
+      ]
+    },
+    {
+      "name": "Jawaharlal Nehru University",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 2
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Jawaharlal Nehru University, Delhi",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 102
+        }
+      ]
+    },
+    {
+      "name": "Jesus & Mary College",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 39
+        }
+      ]
+    },
+    {
+      "name": "JSS Academy of Higher Education and Research",
+      "city": "Mysuru",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 24
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 36
+        }
+      ]
+    },
+    {
+      "name": "K J Somaiya Institute of Management Studies and Research",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 63
+        }
+      ]
+    },
+    {
+      "name": "Kalasalingam Academy of Research and Education",
+      "city": "Srivilliputhur",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 36
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 30
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 50
+        }
+      ]
+    },
+    {
+      "name": "Kalinga Institute of Industrial Technology",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 37
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 15
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 28
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 67
+        }
+      ]
+    },
+    {
+      "name": "Kamala Nehru College",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 43
+        }
+      ]
+    },
+    {
+      "name": "Kanchi Mamunivar Govt. Institute for Postgraduate Studies and Research",
+      "city": "PUDUCHERRY",
+      "state": "Pondicherry",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 77
+        }
+      ]
+    },
+    {
+      "name": "Kerala University",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 21
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 38
+        }
+      ]
+    },
+    {
+      "name": "Keshav Mahavidyalya",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 93
+        }
+      ]
+    },
+    {
+      "name": "King George`s Medical University",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 53
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 88
+        }
+      ]
+    },
+    {
+      "name": "Kirori Mal College",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "name": "Koneru Lakshmaiah Education Foundation University (K L College of Engineering)",
+      "city": "Vaddeswaram",
+      "state": "Andhra Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 35
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 22
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 40
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 79
+        }
+      ]
+    },
+    {
+      "name": "Kongunadu Arts and Science College",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 52
+        }
+      ]
+    },
+    {
+      "name": "Krea University",
+      "city": "Sri City",
+      "state": "Andhra Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 99
+        }
+      ]
+    },
+    {
+      "name": "Kristu Jayanti College",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 60
+        }
+      ]
+    },
+    {
+      "name": "Lady Irwin College",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 23
+        }
+      ]
+    },
+    {
+      "name": "Lady Shri Ram College for Women",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Lovely Professional University",
+      "city": "Phagwara",
+      "state": "Punjab",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 50
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 27
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 45
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 38
+        }
+      ]
+    },
+    {
+      "name": "Loyola College",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "name": "Loyola Institute of Business Administration",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 66
+        }
+      ]
+    },
+    {
+      "name": "M S Ramaiah College of Arts, Science, and Commerce",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 87
+        }
+      ]
+    },
+    {
+      "name": "M. S. Ramaiah Institute of Technology",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 75
+        }
+      ]
+    },
+    {
+      "name": "Madan Mohan Malaviya University of Technology",
+      "city": "Gorakhpur",
+      "state": "Uttar Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 84
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 94
+        }
+      ]
+    },
+    {
+      "name": "Madras Christian College",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 14
+        }
+      ]
+    },
+    {
+      "name": "Madras School of Social Work",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 73
+        }
+      ]
+    },
+    {
+      "name": "Madurai Kamaraj University",
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 63
+        }
+      ]
+    },
+    {
+      "name": "Maharaja Agrasen College",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 86
+        }
+      ]
+    },
+    {
+      "name": "Maharaja's College, Ernakulam",
+      "city": "Ernakulam",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 53
+        }
+      ]
+    },
+    {
+      "name": "Maharishi Markandeshwar (Deemed to be University)",
+      "city": "Ambala",
+      "state": "Haryana",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 71
+        }
+      ]
+    },
+    {
+      "name": "Mahatma Gandhi University",
+      "city": "Kottayam",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 37
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 67
+        }
+      ]
+    },
+    {
+      "name": "Maitreyi College",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 29
+        }
+      ]
+    },
+    {
+      "name": "Malaviya National Institute of Technology",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 43
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 82
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 68
+        }
+      ]
+    },
+    {
+      "name": "Malaviya National Institute of Technology Jaipur",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 26
+        }
+      ]
+    },
+    {
+      "name": "Management Development Institute",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 11
+        }
+      ]
+    },
+    {
+      "name": "Manav Rachna International Institute of Research and Studies",
+      "city": "Faridabad",
+      "state": "Haryana",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 92
+        }
+      ]
+    },
+    {
+      "name": "Manipal Academy of Higher Education, Manipal",
+      "city": "Manipal",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 4
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 14
+        }
+      ]
+    },
+    {
+      "name": "Manipal Institute of Technology",
+      "city": "Manipal",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 56
+        }
+      ]
+    },
+    {
+      "name": "Manipal University, Jaipur",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 64
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 64
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 73
+        }
+      ]
+    },
+    {
+      "name": "Manonmaniam Sundaranar University, Tirunelveli",
+      "city": "Tirunelveli",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 93
+        }
+      ]
+    },
+    {
+      "name": "Mar Athanasius College",
+      "city": "Kothamangalam",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 74
+        }
+      ]
+    },
+    {
+      "name": "Mar Ivanios College",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 66
+        }
+      ]
+    },
+    {
+      "name": "Maulana Azad National Institute of Technology",
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 72
+        }
+      ]
+    },
+    {
+      "name": "Maulana Azad National Institute of Technology Bhopal",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 27
+        }
+      ]
+    },
+    {
+      "name": "MICA",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 32
+        }
+      ]
+    },
+    {
+      "name": "Midnapore College",
+      "city": "Midnapore",
+      "state": "West Bengal",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 32
+        }
+      ]
+    },
+    {
+      "name": "Miranda House",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "name": "Mizoram University",
+      "city": "Aizawl",
+      "state": "Mizoram",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 77
+        }
+      ]
+    },
+    {
+      "name": "Mizoram University, Aizawl",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 93
+        }
+      ]
+    },
+    {
+      "name": "Motilal Nehru National Institute of Technology",
+      "city": "Prayagraj",
+      "state": "Uttar Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 60
+        }
+      ]
+    },
+    {
+      "name": "Motilal Nehru National Institute of Technology Allahabad",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 28
+        }
+      ]
+    },
+    {
+      "name": "Mumbai University",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 61
+        }
+      ]
+    },
+    {
+      "name": "Mysore University",
+      "city": "Mysuru",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 54
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 86
+        }
+      ]
+    },
+    {
+      "name": "National College",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 82
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Advanced Manufacturing Technology, Ranchi",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 91
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Agricultural Extension Management",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 96
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Bank Management",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 91
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Electronics and Information Technology, Agartala",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 132
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Electronics and Information Technology, Aizawl",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 133
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Electronics and Information Technology, Ajmer (Rajasthan)",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 125
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Electronics and Information Technology, Aurangabad (Maharashtra)",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 90
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Electronics and Information Technology, Calicut",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 135
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Electronics and Information Technology, Gorakhpur (UP)",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 126
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Electronics and Information Technology, Imphal",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 134
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Electronics and Information Technology, Kohima",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 136
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Electronics and Information Technology, Patna (Bihar)",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 124
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Electronics and Information Technology, Ropar (Punjab)",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 123
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Electronics and Information Technology, Srinagar",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 137
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Food Technology Entrepreneurship and Management, Kundli",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 108
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Food Technology Entrepreneurship and Management, Thanjavur",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 109
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technical Teachers Training and Research Bhopal",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 130
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology Agartala",
+      "city": "Agratala",
+      "state": "Tripura",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 29
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 82
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology Arunachal Pradesh",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 42
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology Calicut",
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 30
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 25
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 54
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 76
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology Delhi",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 31
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 45
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology Durgapur",
+      "city": "Durgapur",
+      "state": "West Bengal",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 32
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 44
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 93
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology Goa",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 33
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology Hamirpur",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 34
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology Karnataka, Surathkal",
+      "city": "Surathkal",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 35
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 17
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 46
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology Kurukshetra",
+      "city": "Kurukshetra",
+      "state": "Haryana",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 81
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology Meghalaya",
+      "city": "Shillong",
+      "state": "Meghalaya",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 36
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 68
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology Nagaland",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 37
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology Patna",
+      "city": "Patna",
+      "state": "Bihar",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 38
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 55
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology Puducherry",
+      "city": "Karaikal",
+      "state": "Pondicherry",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 39
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 97
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology Raipur",
+      "city": "Raipur",
+      "state": "Chhattisgarh",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 40
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 71
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology Rourkela",
+      "city": "Rourkela",
+      "state": "Odisha",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 19
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 34
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology Sikkim",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 41
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology Silchar",
+      "city": "Silchar",
+      "state": "Assam",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 40
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 92
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology Srinagar",
+      "city": "Srinagar",
+      "state": "Jammu and Kashmir",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 79
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 9
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 31
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 51
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology Warangal",
+      "city": "Warangal",
+      "state": "Telangana",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 21
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 53
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 100
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology, Andhra Pradesh",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 55
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology, Jamshedpur",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 43
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology, Kurukshetra",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 44
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology, Manipur",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 45
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology, Mizoram",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 46
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology, Rourkela",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 47
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology, Silchar",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 48
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology, Srinagar",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 49
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology, Tiruchirappalli",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 50
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology, Uttarakhand",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 51
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Technology, Warangal",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 52
+        }
+      ]
+    },
+    {
+      "name": "Nesamony Memorial Christian College, Marthandam, Kanyakumari Dist.",
+      "city": "Marthandam",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 42
+        }
+      ]
+    },
+    {
+      "name": "Netaji Subhas University of Technology (NSUT)",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 57
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 100
+        }
+      ]
+    },
+    {
+      "name": "New Delhi Institute of Management",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 88
+        }
+      ]
+    },
+    {
+      "name": "Nirma University",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 55
+        }
+      ]
+    },
+    {
+      "name": "NITTE",
+      "city": "Mangaluru",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 66
+        }
+      ]
+    },
+    {
+      "name": "North Eastern Regional Institute of Science and Technology, Nirjuli-791109 (Itanagar),Arunachal Pradesh",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 110
+        }
+      ]
+    },
+    {
+      "name": "North-Eastern Hill University, Shillong",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 114
+        }
+      ]
+    },
+    {
+      "name": "Osmania University",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 43
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 70
+        }
+      ]
+    },
+    {
+      "name": "Pachhunga University College",
+      "city": "Aizawl",
+      "state": "Mizoram",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 35
+        }
+      ]
+    },
+    {
+      "name": "Pandit Deendayal Energy University",
+      "city": "Gandhinagar",
+      "state": "Gujarat",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 89
+        }
+      ]
+    },
+    {
+      "name": "Panjab University",
+      "city": "Chandigarh",
+      "state": "Chandigarh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 38
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 60
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 92
+        }
+      ]
+    },
+    {
+      "name": "Periyar University",
+      "city": "Salem",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 56
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 100
+        }
+      ]
+    },
+    {
+      "name": "Presidency College",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 13
+        }
+      ]
+    },
+    {
+      "name": "Prin. L.N. Welingkar Institute of Management Development and Research (PGDM)",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 84
+        }
+      ]
+    },
+    {
+      "name": "PSG College of Arts and Science",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 11
+        }
+      ]
+    },
+    {
+      "name": "PSG College of Technology",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 67
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 80
+        }
+      ]
+    },
+    {
+      "name": "PSGR Krishnammal College for Women",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "name": "Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design & Manufacture Jabalpur",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 67
+        }
+      ]
+    },
+    {
+      "name": "Puducherry Technological University, Puducherry",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 105
+        }
+      ]
+    },
+    {
+      "name": "Punjab Agricultural University",
+      "city": "Ludhiana",
+      "state": "Punjab",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 57
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 80
+        }
+      ]
+    },
+    {
+      "name": "Punjab Engineering College, Chandigarh",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 101
+        }
+      ]
+    },
+    {
+      "name": "Queen Mary`s College",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 71
+        }
+      ]
+    },
+    {
+      "name": "R.V. College of Engineering",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 99
+        }
+      ]
+    },
+    {
+      "name": "Rajagiri Business School",
+      "city": "Cochin",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 93
+        }
+      ]
+    },
+    {
+      "name": "Rajagiri College of Social Sciences",
+      "city": "Ernakulam",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "name": "Rajiv Gandhi Institute of Petroleum Technology",
+      "city": "Amethi",
+      "state": "Uttar Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 80
+        }
+      ]
+    },
+    {
+      "name": "Rajiv Gandhi National Aviation University, Fursatganj, Amethi (UP)",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 127
+        }
+      ]
+    },
+    {
+      "name": "Rama Krishna Mission Vivekananda Centenary College",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "name": "Ramakrishna Mission Residential College",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 24
+        }
+      ]
+    },
+    {
+      "name": "Ramakrishna Mission Vidyamandira",
+      "city": "Howrah",
+      "state": "West Bengal",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 17
+        }
+      ]
+    },
+    {
+      "name": "Ramanujan College",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 65
+        }
+      ]
+    },
+    {
+      "name": "S S Jain Subodh P G College, Jaipur",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 81
+        }
+      ]
+    },
+    {
+      "name": "S. P. Jain Institute of Management and Research",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "name": "S.B. College, Changanassery",
+      "city": "Kottayam",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 69
+        }
+      ]
+    },
+    {
+      "name": "S.R.M. Institute of Science and Technology",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 13
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 12
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 21
+        }
+      ]
+    },
+    {
+      "name": "Sacred Heart College",
+      "city": "Kochi",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 48
+        }
+      ]
+    },
+    {
+      "name": "Sacred Heart College (Autonomous)",
+      "city": "Tirupattur",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 47
+        }
+      ]
+    },
+    {
+      "name": "Sadakathullah Appa College",
+      "city": "Tirunelveli",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 98
+        }
+      ]
+    },
+    {
+      "name": "Sant Longowal Institute of Engineering and Technology",
+      "city": "Longowal",
+      "state": "Punjab",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 92
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 76
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 85
+        }
+      ]
+    },
+    {
+      "name": "Sardar Vallabhbhai National Institute of Technology",
+      "city": "SURAT",
+      "state": "Gujarat",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 59
+        }
+      ]
+    },
+    {
+      "name": "Sardar Vallabhbhai National Institute of Technology, Surat",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 53
+        }
+      ]
+    },
+    {
+      "name": "Sathyabama Institute of Science and Technology",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 66
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 51
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 85
+        }
+      ]
+    },
+    {
+      "name": "Saveetha Institute of Medical and Technical Sciences",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 53
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 11
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 22
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 74
+        }
+      ]
+    },
+    {
+      "name": "Savitribai Phule Pune University",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 23
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 37
+        }
+      ]
+    },
+    {
+      "name": "School of Engineering, Tezpur University, Napaam, Tezpur",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 94
+        }
+      ]
+    },
+    {
+      "name": "School of Planning & Architecture, Bhopal",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 95
+        }
+      ]
+    },
+    {
+      "name": "School of Planning & Architecture, New Delhi",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 96
+        }
+      ]
+    },
+    {
+      "name": "School of Planning & Architecture: Vijayawada",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 97
+        }
+      ]
+    },
+    {
+      "name": "School of Studies of Engineering and Technology, Guru Ghasidas Vishwavidyalaya, Bilaspur",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 88
+        }
+      ]
+    },
+    {
+      "name": "Scott Christian College",
+      "city": "Nagercoil",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 100
+        }
+      ]
+    },
+    {
+      "name": "Scottish Church College",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 88
+        }
+      ]
+    },
+    {
+      "name": "Shaheed Rajguru College of Applied Sciences for Women",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 38
+        }
+      ]
+    },
+    {
+      "name": "Shanmugha Arts Science Technology and Research Academy",
+      "city": "Thanjavur",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 38
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 28
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 47
+        }
+      ]
+    },
+    {
+      "name": "Sharda University",
+      "city": "Greater Noida",
+      "state": "Uttar Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 86
+        }
+      ]
+    },
+    {
+      "name": "Shiv Nadar University",
+      "city": "Gautam Buddha Nagar",
+      "state": "Uttar Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 62
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 95
+        }
+      ]
+    },
+    {
+      "name": "Shivaji College",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 49
+        }
+      ]
+    },
+    {
+      "name": "Shoolini University of Biotechnology and Management Sciences",
+      "city": "Solan",
+      "state": "Himachal Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 92
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 70
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 89
+        }
+      ]
+    },
+    {
+      "name": "Shri G. S. Institute of Technology and Science Indore",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 129
+        }
+      ]
+    },
+    {
+      "name": "Shri Mata Vaishno Devi University, Katra, Jammu & Kashmir",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 98
+        }
+      ]
+    },
+    {
+      "name": "Shri Ram College of Commerce",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 19
+        }
+      ]
+    },
+    {
+      "name": "Shri Shivaji Science College",
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 99
+        }
+      ]
+    },
+    {
+      "name": "Siddaganga Institute of Technology",
+      "city": "Tumkur",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 100
+        }
+      ]
+    },
+    {
+      "name": "Siksha `O` Anusandhan",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 26
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 14
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 24
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 62
+        }
+      ]
+    },
+    {
+      "name": "SR University",
+      "city": "Warangal",
+      "state": "Telangana",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 98
+        }
+      ]
+    },
+    {
+      "name": "Sri Balaji Vidyapeeth Mahatma Gandhi Medical College",
+      "city": "Puducherry",
+      "state": "Pondicherry",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 68
+        }
+      ]
+    },
+    {
+      "name": "Sri Guru Gobind Singh College of Commerce",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 39
+        }
+      ]
+    },
+    {
+      "name": "Sri Krishna Arts and Science College",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 37
+        }
+      ]
+    },
+    {
+      "name": "Sri Krishna College of Engineering and Technology",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 83
+        }
+      ]
+    },
+    {
+      "name": "Sri Ramachandra Institute of Higher Education and Research",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 55
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 96
+        }
+      ]
+    },
+    {
+      "name": "Sri Ramakrishna College of Arts and Science",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 56
+        }
+      ]
+    },
+    {
+      "name": "Sri Ramakrishna Mission Vidyalaya College of Arts and Science",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 82
+        }
+      ]
+    },
+    {
+      "name": "Sri Sivasubramaniya Nadar College of Engineering",
+      "city": "Kalavakkam",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 46
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 81
+        }
+      ]
+    },
+    {
+      "name": "Sri Venkateswara College",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 21
+        }
+      ]
+    },
+    {
+      "name": "Sri Venkateswara University",
+      "city": "Tirupati",
+      "state": "Andhra Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 87
+        }
+      ]
+    },
+    {
+      "name": "St. Aloysius College",
+      "city": "Mangaluru",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 58
+        }
+      ]
+    },
+    {
+      "name": "St. Joseph's College",
+      "city": "Thrissur",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 85
+        }
+      ]
+    },
+    {
+      "name": "St. Joseph's College, Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 25
+        }
+      ]
+    },
+    {
+      "name": "St. Joseph`s College of Commerce",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 55
+        }
+      ]
+    },
+    {
+      "name": "St. Joseph`s College, Devagiri",
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 61
+        }
+      ]
+    },
+    {
+      "name": "St. Stephens's College",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "name": "St. Teresa's College, Ernakulam",
+      "city": "Ernakulam",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 46
+        }
+      ]
+    },
+    {
+      "name": "St. Thomas College, Thrissur",
+      "city": "Thrissur",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 57
+        }
+      ]
+    },
+    {
+      "name": "St. Xavier's College, Palayamkottai",
+      "city": "Palayamkottai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 36
+        }
+      ]
+    },
+    {
+      "name": "St. Xavier`s College",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 6
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 89
+        }
+      ]
+    },
+    {
+      "name": "Stella Maris College for Women",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 30
+        }
+      ]
+    },
+    {
+      "name": "SVKM`s Narsee Monjee Institute of Management Studies",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 49
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 84
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 21
+        }
+      ]
+    },
+    {
+      "name": "Symbiosis Institute of Business Management",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 13
+        }
+      ]
+    },
+    {
+      "name": "Symbiosis International",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 31
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 52
+        }
+      ]
+    },
+    {
+      "name": "T. A. Pai Management Institute, Manipal",
+      "city": "Manipal",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 58
+        }
+      ]
+    },
+    {
+      "name": "Tamil Nadu Agricultural University",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 84
+        }
+      ]
+    },
+    {
+      "name": "Tata Institute of Social Sciences",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 58
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 98
+        }
+      ]
+    },
+    {
+      "name": "Tezpur University",
+      "city": "Tezpur",
+      "state": "Assam",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 69
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 95
+        }
+      ]
+    },
+    {
+      "name": "Thapar Institute of Engineering and Technology (Deemed-to-be-university)",
+      "city": "Patiala",
+      "state": "Punjab",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 29
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 29
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 43
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 44
+        }
+      ]
+    },
+    {
+      "name": "The American College",
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 54
+        }
+      ]
+    },
+    {
+      "name": "Thiagarajar College",
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "name": "Thiagarajar School of Management",
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 82
+        }
+      ]
+    },
+    {
+      "name": "University College, Thiruvananthapuram",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 22
+        }
+      ]
+    },
+    {
+      "name": "University of Agricultural Sciences",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 90
+        }
+      ]
+    },
+    {
+      "name": "University of Delhi",
+      "city": "Delhi",
+      "state": "Delhi",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 6
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "name": "University of Hyderabad",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 100
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 70
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 17
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 25
+        }
+      ]
+    },
+    {
+      "name": "University of Jammu",
+      "city": "Jammu",
+      "state": "Jammu and Kashmir",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 50
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 87
+        }
+      ]
+    },
+    {
+      "name": "University of Kashmir",
+      "city": "Srinagar",
+      "state": "Jammu and Kashmir",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 45
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 69
+        }
+      ]
+    },
+    {
+      "name": "University of Lucknow",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 97
+        }
+      ]
+    },
+    {
+      "name": "University of Madras",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 39
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 64
+        }
+      ]
+    },
+    {
+      "name": "UPES",
+      "city": "Dehradun",
+      "state": "Uttarakhand",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 42
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 46
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 59
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 41
+        }
+      ]
+    },
+    {
+      "name": "V.O. Chidambaram College",
+      "city": "Thoothukudi",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 28
+        }
+      ]
+    },
+    {
+      "name": "Vel Tech Rangarajan Dr. Sagunthala R & D Institute of Science and Technology",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 86
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 96
+        }
+      ]
+    },
+    {
+      "name": "Vellore Institute of Technology",
+      "city": "Vellore",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 11
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 10
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 19
+        }
+      ]
+    },
+    {
+      "name": "Vignan's Foundation for Science, Technology and Research",
+      "city": "Guntur",
+      "state": "Andhra Pradesh",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 91
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 72
+        }
+      ]
+    },
+    {
+      "name": "Vimala College, Thrissur",
+      "city": "Thrissur",
+      "state": "Kerala",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 80
+        }
+      ]
+    },
+    {
+      "name": "Virudhunagar Hindu Nadars Senthikumara Nadar College",
+      "city": "Virudhunagar",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 95
+        }
+      ]
+    },
+    {
+      "name": "Visvesvaraya National Institute of Technology Nagpur",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 39
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Overall",
+          "rank": 77
+        }
+      ]
+    },
+    {
+      "name": "Visvesvaraya National Institute of Technology, Nagpur",
+      "city": "",
+      "state": "",
+      "sources": [
+        {
+          "name": "JoSAA",
+          "year": 2026,
+          "rank": 54
+        }
+      ]
+    },
+    {
+      "name": "Visvesvaraya Technological University",
+      "city": "Belgaum",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Engineering",
+          "rank": 69
+        },
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 75
+        }
+      ]
+    },
+    {
+      "name": "Women`s Christian College",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "College",
+          "rank": 67
+        }
+      ]
+    },
+    {
+      "name": "XIM University",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 43
+        }
+      ]
+    },
+    {
+      "name": "XLRI - Xavier School of Management",
+      "city": "Jamshedpur",
+      "state": "Jharkhand",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "Management",
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "name": "Yenepoya University",
+      "city": "Mangaluru",
+      "state": "Karnataka",
+      "sources": [
+        {
+          "name": "NIRF",
+          "year": 2024,
+          "category": "University",
+          "rank": 95
+        }
+      ]
+    }
+  ]
+}

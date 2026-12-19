@@ -26,11 +26,12 @@ A multi-user, privacy-preserving AI-powered job and internship discovery, hybrid
 - **CORS, Lifespan & Rate Limiting:** Configurable `CORS_ORIGINS`, automatic SQLAlchemy table initialization on startup, optional `APScheduler` lifecycle (`SCHEDULER_ENABLED`), secret-redacting logging (`app/core/logging.py`), and sliding-window rate limiting (`app/core/rate_limit.py`).
 
 ### 2. Multi-User Authentication, Security & Isolation (`app/api/v1/auth.py`)
-- **Argon2id + HS256 JWT (`jti` Revocation):** `POST /api/v1/auth/register`, `POST /api/v1/auth/login`, `POST /api/v1/auth/logout`, `GET /api/v1/auth/me`, optional OAuth2 (`GET /api/v1/auth/oauth/{provider}/login|callback`), and `DELETE /api/v1/auth/delete-account` (commits DB cascade deletion + purges `data/uploads/{user_id}` and `data/tailored/{user_id}`).
+- **Argon2id + HS256 JWT (`jti` Revocation):** `POST /api/v1/auth/register`, `POST /api/v1/auth/login`, `POST /api/v1/auth/logout`, `GET /api/v1/auth/me`, optional OAuth2 (`GET /api/v1/auth/oauth/{provider}/login|callback`), and `DELETE /api/v1/auth/delete-account` (commits DB cascade deletion + purges `data/uploads/{user_id}` and `data/tailored/{user_id}`). OAuth uses a signed, provider-bound, short-lived state cookie and returns successful sessions to the frontend at `/auth/callback`.
 - **Strict Multi-User Isolation:** Every user-owned table enforces `user_id` ownership and `ON DELETE CASCADE`; cross-user access returns `403`/`404`.
 
 ### 3. 15-Question Onboarding & Persistent Profile (`app/api/v1/onboarding.py`, `app/api/v1/profile.py`)
-- **`GET/PUT /api/v1/onboarding`:** Partial draft saves (`complete=false`), conditional Q2 experience fields, conditional Q5 multi-type compensation, conditional Q12 internship duration, Q6 primary/secondary/custom domain split across 16 canonical tech domains + `Other`, and optional fresher Q9 fields.
+- **`GET/PUT /api/v1/onboarding`:** Partial draft saves (`complete=false`), experience year/month fields only for Working professional, conditional Q5 multi-type compensation, conditional Q12 internship duration, Q6 primary/secondary/custom domain split across 16 canonical tech domains + `Other`, and optional fresher Q9 fields. Location suggestions (`GET /api/v1/onboarding/options/locations`) are constrained to known listings plus the Indian tech-hub directory; default country/currency are India/INR.
+- **Resume-assisted profile setup:** The onboarding skills step supports consent-gated PDF/DOCX upload and editable parsed skills/education. Institution search uses published NIRF 2024 category entries and JoSAA 2026 participants (`frontend/public/data/institutions.json`); the catalogue is not exhaustive and allows manual institution entry. Indian city suggestions span tier-1 and selected tier-2 tech hubs (`app/data/india_tech_cities.json`).
 - **`require_onboarded` Gate & Profile CRUD:** Gates discovery, matching, feed, dashboard, applications, and resume tailoring (`403 ONBOARDING_REQUIRED`) until completed. Completed users are never re-prompted on login and can edit via `GET/PUT /api/v1/profile`.
 
 ### 4. Modular Job Discovery Engine (`app/connectors/`, `app/api/v1/discovery.py`)
@@ -83,7 +84,7 @@ A multi-user, privacy-preserving AI-powered job and internship discovery, hybrid
    - **Runtime & Database:** `APP_ENV`, `LOG_LEVEL`, `TIMEZONE`, `DATABASE_URL` (default `sqlite:///./data/aicm.db`; supports `postgresql+psycopg://...`)
    - **Security & Encryption:** `JWT_SECRET_KEY`, `JWT_ALGORITHM`, `JWT_EXPIRE_MINUTES`, `ENCRYPTION_KEY` (Fernet key; required non-placeholder in `production`)
    - **CORS, Proxy & Rate Limits:** `CORS_ORIGINS`, `TRUST_PROXY_HEADERS`, `RATE_LIMIT_ENABLED`, `RATE_LIMIT_AUTH_PER_MIN`, `RATE_LIMIT_API_PER_MIN`
-   - **Optional OAuth2:** `GOOGLE_OAUTH_CLIENT_ID`, `GOOGLE_OAUTH_CLIENT_SECRET`, `GITHUB_OAUTH_CLIENT_ID`, `GITHUB_OAUTH_CLIENT_SECRET`, `OAUTH_REDIRECT_BASE_URL`
+   - **Optional OAuth2:** `GOOGLE_OAUTH_CLIENT_ID`, `GOOGLE_OAUTH_CLIENT_SECRET`, `GITHUB_OAUTH_CLIENT_ID`, `GITHUB_OAUTH_CLIENT_SECRET`, `OAUTH_REDIRECT_BASE_URL`, `FRONTEND_BASE_URL`. Register `http://localhost:8000/api/v1/auth/oauth/google/callback` and/or `http://localhost:8000/api/v1/auth/oauth/github/callback` in the provider console. Without provider credentials, social sign-in returns `OAUTH_NOT_CONFIGURED`.
    - **Uploads & Discovery:** `MAX_UPLOAD_BYTES`, `MAX_DOCX_UNCOMPRESSED_BYTES`, `UPLOAD_DIR`, `TAILORED_DIR`, `MAX_JOBS_PER_CONNECTOR`, `MAX_VERIFY_URLS_PER_RUN`, `CONNECTOR_TIMEOUT_SECONDS`, `CONNECTOR_RATE_LIMIT_SECONDS`, `STALE_LISTING_HOURS`, `ADZUNA_APP_ID`, `ADZUNA_APP_KEY`, `JSEARCH_API_KEY`, `USAJOBS_API_KEY`, `USAJOBS_USER_AGENT`
    - **AI, Cache, Scheduler & SMTP:** `EMBEDDING_BACKEND`, `HF_EMBEDDING_MODEL`, `HF_TAILOR_MODEL`, `HF_LOCAL_FILES_ONLY`, `REDIS_URL`, `SCHEDULER_ENABLED`, `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `SMTP_FROM_EMAIL`, `SMTP_USE_TLS`
 
@@ -91,14 +92,14 @@ A multi-user, privacy-preserving AI-powered job and internship discovery, hybrid
    ```powershell
    .\.venv\Scripts\python.exe -m uvicorn app.web:app --reload --port 8000
    ```
-   - OpenAPI / Swagger UI: `http://127.0.0.1:8000/docs`
-   - Healthcheck: `http://127.0.0.1:8000/health`
+   - OpenAPI / Swagger UI: `http://localhost:8000/docs`
+   - Healthcheck: `http://localhost:8000/health`
 
 4. **Run the verified test suite (Phases 1–5 + non-LaTeX legacy tests):**
    ```powershell
    .\.venv\Scripts\python.exe -m pytest tests/ -k "not test_real_latex_compilation_and_pdf_validation" -v
    ```
-   Expected current result: **47 passed, 1 deselected**.
+   Expected current result: **48 passed, 1 deselected**.
 
 5. **Run the Next.js frontend locally:**
    ```powershell
@@ -107,7 +108,7 @@ A multi-user, privacy-preserving AI-powered job and internship discovery, hybrid
    npm install
    npm run dev
    ```
-   Open `http://127.0.0.1:3000`.
+   Open `http://localhost:3000` (keep the host consistent with the OAuth callback and API settings).
 
 6. **Run the Docker Compose stack:**
    ```powershell
@@ -121,6 +122,8 @@ A multi-user, privacy-preserving AI-powered job and internship discovery, hybrid
 - **ToS-Restricted & Key-Gated Job Boards:** Platforms with strict anti-bot/ToS restrictions (LinkedIn, Glassdoor, Indeed, Internshala, Wellfound, Naukri) are not scraped automatically in the web discovery engine; Adzuna, JSearch, and USAJobs require operator API keys to activate.
 - **Optional Heavy ML Stack:** `requirements-ml.txt` (`sentence-transformers`, `transformers`, `torch`) is optional; when absent or offline, `EMBEDDING_BACKEND=auto` seamlessly falls back to deterministic `numpy` TF-IDF + cosine similarity and local RAG tailoring.
 - **Windows MiKTeX Legacy Test:** Legacy test `tests/test_resume_pipeline.py::test_real_latex_compilation_and_pdf_validation` can fail in sandboxed Windows environments due to MiKTeX registry access permissions (`pdflatex.exe`). The multi-user web platform uses pure-Python PDF/DOCX libraries (`pymupdf`, `python-docx`, `reportlab`) and does not require `pdflatex`.
+- **OAuth Credentials:** Google/GitHub sign-in is implemented but cannot succeed until provider-issued client ID/secret values and the matching callback URLs are configured. The institution snapshot contains published NIRF 2024 ranking entries and JoSAA 2026 participants, not every Indian institution; candidates can enter other institutions manually.
+- **Frontend Lint:** The workspace-wide ESLint command reports existing issues in other routes; targeted ESLint checks for the updated onboarding and auth pages pass.
 
 ---
 

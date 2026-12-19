@@ -2,8 +2,12 @@
 
 from __future__ import annotations
 
+import base64
+import hashlib
+import hmac
 import secrets
 import shutil
+import time
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from urllib.parse import urlencode
@@ -36,6 +40,42 @@ from app.schemas.auth import (
 logger = get_logger("services.auth")
 
 SUPPORTED_OAUTH_PROVIDERS = {"google", "github"}
+OAUTH_STATE_MAX_AGE_SECONDS = 600
+
+
+def create_oauth_state(provider: str) -> str:
+    """Create a short-lived, provider-bound, signed OAuth state value."""
+    settings = get_web_settings()
+    payload = f"{provider}.{int(time.time())}.{secrets.token_urlsafe(24)}"
+    signature = hmac.new(
+        settings.jwt_secret_key.encode("utf-8"), payload.encode("utf-8"), hashlib.sha256
+    ).hexdigest()
+    return base64.urlsafe_b64encode(f"{payload}.{signature}".encode("ascii")).decode("ascii").rstrip("=")
+
+
+def validate_oauth_state(provider: str, state: str | None) -> bool:
+    """Verify OAuth state signature, provider binding, and short lifetime."""
+    if not state:
+        return False
+    settings = get_web_settings()
+    try:
+        padded = state + "=" * (-len(state) % 4)
+        decoded = base64.urlsafe_b64decode(padded.encode("ascii")).decode("ascii")
+        state_provider, issued_text, nonce, signature = decoded.split(".", maxsplit=3)
+        issued_at = int(issued_text)
+    except (ValueError, UnicodeError):
+        return False
+
+    payload = f"{state_provider}.{issued_text}.{nonce}"
+    expected = hmac.new(
+        settings.jwt_secret_key.encode("utf-8"), payload.encode("utf-8"), hashlib.sha256
+    ).hexdigest()
+    age = int(time.time()) - issued_at
+    return (
+        state_provider == provider.strip().lower()
+        and 0 <= age <= OAUTH_STATE_MAX_AGE_SECONDS
+        and hmac.compare_digest(signature, expected)
+    )
 
 
 @dataclass
@@ -75,7 +115,7 @@ class OAuthProviderService:
                 },
             )
         client_id, _ = creds
-        oauth_state = state or secrets.token_urlsafe(24)
+        oauth_state = create_oauth_state(norm)
         redirect_uri = (
             f"{settings.oauth_redirect_base_url.rstrip('/')}/api/v1/auth/oauth/{norm}/callback"
         )

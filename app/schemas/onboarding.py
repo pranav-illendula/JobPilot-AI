@@ -23,7 +23,7 @@ from app.core.constants import (
 
 
 class CompensationTierInput(BaseModel):
-    currency: str = Field(default="USD", max_length=12)
+    currency: str = Field(default="INR", max_length=12)
     min_amount: float | None = Field(default=None, ge=0)
     preferred_amount: float | None = Field(default=None, ge=0)
     unit: str = Field(default="annual", max_length=32)

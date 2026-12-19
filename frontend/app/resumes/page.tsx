@@ -51,7 +51,7 @@ export default function ResumesPage(){
     document.body.appendChild(link);link.click();link.remove();URL.revokeObjectURL(url);
   }
   return <AppShell>
-    <div className="mb-6"><h1 className="text-2xl font-black">Resume Intelligence</h1><p className="muted text-sm mt-1">Upload, compare, tailor, review, and export. Outputs never bypass candidate approval.</p></div>
+    <div className="mb-8 border-b border-[var(--line)] pb-6"><div className="eyebrow">Evidence-led review</div><h1 className="display mt-2 text-5xl">Resume desk</h1><p className="muted mt-3 text-sm">Upload, compare, tailor, and approve without invented claims.</p></div>
     {error&&<div className="toast-error mb-5">{error}</div>}
     <div className="grid xl:grid-cols-[1fr_1fr] gap-5">
       <section className="card p-5">

@@ -1,26 +1,82 @@
 @import "tailwindcss";
 
 :root {
-  --ink: #172033;
-  --muted: #68738a;
-  --line: #e5e9f2;
-  --blue: #3157d5;
-  --surface: #ffffff;
-  --canvas: #f5f7fb;
+  --ink: #16243a;
+  --muted: #687287;
+  --line: #dfe4df;
+  --blue: #2457d6;
+  --blue-dark: #163b92;
+  --lime: #d8ee78;
+  --surface: #fffef9;
+  --canvas: #f3f5ef;
+  --soft-blue: #edf3ff;
 }
 * { box-sizing: border-box; }
 html, body { min-height: 100%; }
-body { margin: 0; background: var(--canvas); color: var(--ink); font-family: Arial, Helvetica, sans-serif; }
+body {
+  margin: 0;
+  background:
+    linear-gradient(rgba(22,36,58,.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(22,36,58,.025) 1px, transparent 1px),
+    var(--canvas);
+  background-size: 28px 28px;
+  color: var(--ink);
+  font-family: "Segoe UI", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
 button, input, select, textarea { font: inherit; }
 button { cursor: pointer; }
-.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 8px 30px rgba(27,39,74,.04); }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  box-shadow: 0 14px 36px rgba(22,36,58,.055);
+}
 .muted { color: var(--muted); }
-.btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; border-radius:10px; border:1px solid var(--line); padding:10px 14px; background:white; color:var(--ink); font-weight:700; }
-.btn.primary { border-color:var(--blue); background:var(--blue); color:white; }
-.btn.danger { border-color:#fecaca; background:#fff7f7; color:#b42318; }
+.display {
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: -.035em;
+  line-height: .96;
+}
+.eyebrow {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--blue-dark);
+}
+.btn {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  min-height: 42px;
+  border-radius:3px;
+  border:1px solid var(--line);
+  padding:10px 14px;
+  background:var(--surface);
+  color:var(--ink);
+  font-weight:750;
+  transition: background .16s ease, border-color .16s ease, transform .16s ease;
+}
+.btn:hover { border-color:#b7c0b7; background:#f9faf6; }
+.btn:active { transform: translateY(1px); }
+.btn.primary { border-color:var(--ink); background:var(--ink); color:white; }
+.btn.primary:hover { background:var(--blue-dark); border-color:var(--blue-dark); }
+.btn.accent { border-color:var(--lime); background:var(--lime); color:var(--ink); }
+.btn.danger { border-color:#efb8af; background:#fff8f5; color:#9e382b; }
 .btn:disabled { opacity:.55; cursor:not-allowed; }
-.field { width:100%; border:1px solid #dbe1ec; border-radius:10px; background:white; padding:10px 12px; outline:none; }
-.field:focus { border-color:#7b91df; box-shadow:0 0 0 3px rgba(49,87,213,.10); }
+.field { width:100%; border:1px solid #ccd4cb; border-radius:3px; background:var(--surface); padding:10px 12px; outline:none; }
+.field:focus { border-color:var(--blue); box-shadow:0 0 0 3px rgba(36,87,214,.12); }
 .label { display:block; margin-bottom:6px; font-size:13px; font-weight:800; color:#39435a; }
-.pill { display:inline-flex; align-items:center; border-radius:999px; padding:4px 9px; font-size:12px; font-weight:800; background:#eef2ff; color:#4053a3; }
+.pill { display:inline-flex; align-items:center; border-radius:999px; padding:5px 9px; font-size:12px; font-weight:800; background:#edf1e8; color:#4c5b50; }
+.toast-error { border:1px solid #efb8af; background:#fff8f5; color:#8f3025; border-radius:3px; padding:12px 14px; }
+.rule { height:1px; background:var(--line); }
+.focus-ring:focus-visible, button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 3px solid rgba(36,87,214,.28);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior:auto !important; transition:none !important; animation:none !important; }
+}
 .toast-error { border:1px solid #fecaca; background:#fff7f7; color:#9f1d1d; border-radius:10px; padding:10px 12px; }

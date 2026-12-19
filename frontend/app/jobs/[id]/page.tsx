@@ -17,7 +17,7 @@ function JobDetailContent() {
   if(error)return <AppShell><div className="toast-error">{error}</div></AppShell>;
   const match=job.match_breakdown || {};
   return <AppShell>
-    <button className="btn mb-5" onClick={()=>router.push("/jobs")}>← Back to feed</button>
+    <button className="btn mb-6" onClick={()=>router.push("/jobs")}>← Back to opportunities</button>
     <div className="grid lg:grid-cols-[1fr_340px] gap-5">
       <div className="card p-6"><h1 className="text-2xl font-black">{job.title}</h1><p className="muted mt-1">{job.company_name} · {job.location} · {job.work_mode}</p>
         <div className="flex flex-wrap gap-2 mt-4"><span className="pill">{job.overall_score}% {job.match_band}</span><span className="pill">{job.hard_eligibility_passed?"Eligible":"Ineligible"}</span><span className="pill">{job.opportunity_type}</span></div>

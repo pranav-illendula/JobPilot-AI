@@ -75,6 +75,9 @@ class WebSettings(BaseSettings):
     oauth_redirect_base_url: str = Field(
         default="http://localhost:8000", alias="OAUTH_REDIRECT_BASE_URL"
     )
+    frontend_base_url: str = Field(
+        default="http://localhost:3000", alias="FRONTEND_BASE_URL"
+    )
 
     # Uploads & Artifact Paths
     max_upload_bytes: int = Field(default=5 * 1024 * 1024, alias="MAX_UPLOAD_BYTES")

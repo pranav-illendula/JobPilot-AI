@@ -30,7 +30,7 @@ from app.core.security import (
 )
 from app.db.models import CandidateProfile, OnboardingResponse, RevokedToken, User
 from app.db.session import SessionLocal, configure_database, init_db
-from app.services.auth_service import OAuthProviderService, OAuthUserInfo
+from app.services.auth_service import OAuthProviderService, OAuthUserInfo, create_oauth_state
 
 
 @pytest.fixture()
@@ -145,7 +145,8 @@ def test_optional_oauth_unconfigured_and_mocked_flow(m1_client):
     # Mocked OAuth provider creates passwordless account
     class FakeOAuthService(OAuthProviderService):
         def get_authorization_url(self, provider: str, state: str | None = None) -> tuple[str, str]:
-            return "https://accounts.google.com/o/oauth2/v2/auth?mock=1", state or "mockstate"
+            resolved_state = state or create_oauth_state(provider)
+            return f"https://accounts.google.com/o/oauth2/v2/auth?mock=1&state={resolved_state}", resolved_state
 
         def exchange_code(self, provider: str, code: str, state: str | None = None) -> OAuthUserInfo:
             return OAuthUserInfo(
@@ -158,16 +159,37 @@ def test_optional_oauth_unconfigured_and_mocked_flow(m1_client):
 
     app.dependency_overrides[get_oauth_provider_service] = lambda: FakeOAuthService()
     try:
-        login_init = client.get("/api/v1/auth/oauth/google/login?state=s123")
+        login_init = client.get("/api/v1/auth/oauth/google/login")
         assert login_init.status_code == 200
         assert "accounts.google.com" in login_init.json()["authorization_url"]
+        oauth_state = login_init.json()["state"]
 
-        cb = client.get("/api/v1/auth/oauth/google/callback?code=authcode1&state=s123")
-        assert cb.status_code == 200
-        oauth_data = cb.json()
-        assert oauth_data["user"]["email"] == "oauth.user@example.com"
-        assert oauth_data["user"]["oauth_provider"] == "google"
-        oauth_token = oauth_data["access_token"]
+        mismatch = client.get(
+            "/api/v1/auth/oauth/google/callback?code=authcode1&state=wrong",
+            follow_redirects=False,
+        )
+        assert mismatch.status_code == 400
+        assert mismatch.json()["detail"]["code"] == "OAUTH_STATE_MISMATCH"
+
+        invalid_state = "not-a-valid-signed-state"
+        client.cookies.clear()
+        invalid = client.get(
+            f"/api/v1/auth/oauth/google/callback?code=authcode1&state={invalid_state}",
+            headers={"Cookie": f"jobpilot_oauth_google={invalid_state}"},
+            follow_redirects=False,
+        )
+        assert invalid.status_code == 400
+        assert invalid.json()["detail"]["code"] == "OAUTH_STATE_INVALID"
+        client.cookies.set("jobpilot_oauth_google", oauth_state, path="/api/v1/auth/oauth/")
+
+        cb = client.get(
+            f"/api/v1/auth/oauth/google/callback?code=authcode1&state={oauth_state}",
+            follow_redirects=False,
+        )
+        assert cb.status_code == 303
+        assert cb.headers["location"].startswith("http://localhost:3000/auth/callback#access_token=")
+        oauth_token = cb.headers["location"].split("access_token=", maxsplit=1)[1]
+        assert oauth_token
 
         # Password login rejected cleanly for passwordless OAuth account
         pw_attempt = client.post(

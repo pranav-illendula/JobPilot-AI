@@ -14,7 +14,7 @@ export default function ApplicationsPage(){
   async function update(id:string,status:string){await api(`/api/v1/applications/${id}`,{method:"PATCH",body:JSON.stringify({status})});load()}
   async function remove(id:string){await api(`/api/v1/applications/${id}`,{method:"DELETE"});load()}
   return <AppShell>
-    <div className="mb-6"><h1 className="text-2xl font-black">Application Tracker</h1><p className="muted text-sm mt-1">Manual tracking only. JobPilot never submits applications automatically.</p></div>
+    <div className="mb-8 border-b border-[var(--line)] pb-6"><div className="eyebrow">Manual candidate log</div><h1 className="display mt-2 text-5xl">Applications</h1><p className="muted mt-3 text-sm">Track each move yourself. JobPilot never submits an application.</p></div>
     {error&&<div className="toast-error mb-4">{error}</div>}
     {items.length===0?<div className="card p-8 text-center muted">No applications tracked yet.</div>:<div className="grid xl:grid-cols-2 gap-4">{items.map(app=><article className="card p-5" key={app.id}>
       <div className="flex justify-between gap-3"><div><h2 className="font-black">{app.job_title}</h2><p className="text-sm muted mt-1">{app.company_name} · {app.location}</p></div>{app.overall_score!=null&&<span className="pill h-fit">{Math.round(app.overall_score)}% · {app.match_band}</span>}</div>

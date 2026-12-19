@@ -170,7 +170,7 @@ def _validate_complete_answers(merged: dict[str, Any]) -> None:
     current_status = (merged.get("current_status") or "").strip()
     if not current_status:
         errors.append("Q2 current_status is required.")
-    elif current_status in EXPERIENCED_STATUSES or merged.get("has_experience") is True:
+    elif current_status in EXPERIENCED_STATUSES:
         if merged.get("experience_years") is None and merged.get("experience_months") is None:
             errors.append(
                 "Q2 experience_years or experience_months is required for experienced candidates."
@@ -254,6 +254,13 @@ def save_onboarding(
     incoming = payload.model_dump(exclude_none=True, exclude={"complete", "current_step"})
     merged = dict(resp.answers_json or {})
     merged.update(incoming)
+    if (
+        "current_status" in incoming
+        and incoming["current_status"] not in EXPERIENCED_STATUSES
+    ):
+        merged.pop("experience_years", None)
+        merged.pop("experience_months", None)
+        merged.pop("has_experience", None)
 
     if payload.complete:
         _validate_complete_answers(merged)
@@ -268,8 +275,12 @@ def save_onboarding(
         profile.current_status = merged["current_status"] or ""
     if "experience_years" in merged and merged["experience_years"] is not None:
         profile.experience_years = int(merged["experience_years"])
+    elif "current_status" in incoming and incoming["current_status"] not in EXPERIENCED_STATUSES:
+        profile.experience_years = 0
     if "experience_months" in merged and merged["experience_months"] is not None:
         profile.experience_months = int(merged["experience_months"])
+    elif "current_status" in incoming and incoming["current_status"] not in EXPERIENCED_STATUSES:
+        profile.experience_months = 0
     if "preferred_opportunity_level" in merged:
         profile.preferred_opportunity_level = merged["preferred_opportunity_level"] or "No preference"
     if "country" in merged:
@@ -321,7 +332,7 @@ def save_onboarding(
 
     if "compensation" in merged and isinstance(merged["compensation"], dict):
         comp = merged["compensation"]
-        pref.compensation_currency = comp.get("currency") or "USD"
+        pref.compensation_currency = comp.get("currency") or "INR"
         pref.compensation_min = comp.get("min_amount")
         pref.compensation_preferred = comp.get("preferred_amount")
         pref.compensation_unit = comp.get("unit") or "annual"

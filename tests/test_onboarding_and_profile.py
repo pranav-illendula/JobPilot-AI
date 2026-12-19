@@ -128,6 +128,49 @@ def test_onboarding_gate_partial_draft_and_conditional_validation(onboarding_cli
     assert any("Q2" in e for e in missing_q2_exp.json()["detail"]["errors"])
 
 
+def test_india_location_options_and_working_professional_only_experience(onboarding_client: TestClient):
+    token, _ = _register_and_token(onboarding_client, "india-defaults@example.com")
+    headers = {"Authorization": f"Bearer {token}"}
+
+    locations = onboarding_client.get(
+        "/api/v1/onboarding/options/locations?country=India&query=beng",
+        headers=headers,
+    )
+    assert locations.status_code == 200
+    assert "India" in locations.json()["countries"]
+    assert locations.json()["cities"] == ["Bengaluru"]
+
+    working = onboarding_client.put(
+        "/api/v1/onboarding",
+        headers=headers,
+        json={"current_status": "Working professional", "experience_years": 4, "experience_months": 6},
+    )
+    assert working.status_code == 200
+
+    student = onboarding_client.put(
+        "/api/v1/onboarding",
+        headers=headers,
+        json={"current_status": "Student"},
+    )
+    assert student.status_code == 200
+    answers = onboarding_client.get("/api/v1/onboarding", headers=headers).json()["answers"]
+    assert "experience_years" not in answers
+    assert "experience_months" not in answers
+    profile = onboarding_client.get("/api/v1/profile", headers=headers).json()["profile"]
+    assert profile["experience_years"] == 0
+    assert profile["experience_months"] == 0
+    assert profile["country"] == "India"
+    preferences = onboarding_client.get("/api/v1/profile", headers=headers).json()["preferences"]
+    assert preferences["compensation_currency"] == "INR"
+
+    invalid_status = onboarding_client.put(
+        "/api/v1/onboarding",
+        headers=headers,
+        json={"current_status": "Unemployed/Job seeker"},
+    )
+    assert invalid_status.status_code == 422
+
+
 def test_complete_15q_onboarding_fresher_non_reprompt_and_profile_editing(onboarding_client: TestClient):
     # Verify canonical domain & Q14 source coverage
     assert len(CANONICAL_TECH_DOMAINS) == 17  # 16 domains + Other

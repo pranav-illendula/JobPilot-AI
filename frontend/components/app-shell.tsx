@@ -6,11 +6,11 @@ import { useEffect, type ReactNode } from "react";
 import { useAuth } from "@/components/auth-provider";
 
 const links = [
-  ["Dashboard", "/dashboard"],
-  ["Job Feed", "/jobs"],
+  ["Overview", "/dashboard"],
+  ["Opportunities", "/jobs"],
   ["Applications", "/applications"],
   ["Resumes", "/resumes"],
-  ["Notifications", "/notifications"],
+  ["Updates", "/notifications"],
   ["Profile", "/profile"],
   ["Settings", "/settings"],
 ];
@@ -32,14 +32,15 @@ export function AppShell({ children }: { children: ReactNode }) {
 
   return (
     <div className="min-h-screen flex">
-      <aside className="w-[232px] shrink-0 border-r border-[var(--line)] bg-white px-4 py-5 hidden md:flex flex-col">
-        <div className="px-2 mb-7">
-          <div className="font-black text-xl"><span className="text-[var(--blue)]">JobPilot</span> AI</div>
-          <div className="text-xs muted mt-1">Candidate workspace</div>
+      <aside className="w-[248px] shrink-0 border-r border-[var(--line)] bg-[var(--surface)] px-5 py-6 hidden md:flex flex-col">
+        <div className="mb-8 px-1">
+          <div className="display text-[29px]">JobPilot</div>
+          <div className="mt-1 text-xs font-bold tracking-[.16em] text-[var(--blue)]">CAREER COMMAND</div>
         </div>
-        <nav className="space-y-1">
-          {links.map(([label, href]) => (
-            <Link key={href} href={href} className={`block rounded-lg px-3 py-2.5 text-sm font-bold ${pathname === href ? "bg-[#edf2ff] text-[var(--blue)]" : "text-[#667087] hover:bg-[#f6f7fb]"}`}>
+        <nav className="space-y-1 border-l border-[var(--line)]">
+          {links.map(([label, href], index) => (
+            <Link key={href} href={href} className={`group flex items-center gap-3 border-l-2 px-3 py-2.5 text-sm font-bold -ml-px ${pathname === href ? "border-[var(--blue)] bg-[var(--soft-blue)] text-[var(--blue-dark)]" : "border-transparent text-[#667087] hover:border-[#b8c1b8] hover:text-[var(--ink)]"}`}>
+              <span className="w-5 text-[10px] font-black text-[#9aa397]">{String(index + 1).padStart(2,"0")}</span>
               {label}
             </Link>
           ))}
@@ -50,9 +51,12 @@ export function AppShell({ children }: { children: ReactNode }) {
         </div>
       </aside>
       <main className="flex-1 min-w-0">
-        <header className="h-16 border-b border-[var(--line)] bg-white px-5 md:px-8 flex items-center justify-between">
-          <Link href="/dashboard" className="font-black md:hidden">JobPilot AI</Link>
-          <div className="text-sm muted hidden md:block">Welcome back, {user.full_name || "Candidate"}</div>
+        <header className="h-16 border-b border-[var(--line)] bg-[rgba(255,254,249,.92)] px-5 md:px-8 flex items-center justify-between">
+          <Link href="/dashboard" className="display text-xl md:hidden">JobPilot</Link>
+          <div className="hidden md:block">
+            <div className="eyebrow">Candidate desk</div>
+            <div className="mt-1 text-sm font-bold">{user.full_name || "Candidate"}</div>
+          </div>
           <div className="flex gap-2 md:hidden">
             {links.slice(0, 5).map(([label, href]) => <Link key={href} href={href} className="text-xs font-bold px-2 py-1">{label}</Link>)}
           </div>

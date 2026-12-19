@@ -132,7 +132,7 @@ class CandidateProfile(Base):
     preferred_opportunity_level: Mapped[str] = mapped_column(
         String(64), nullable=False, default="No preference"
     )
-    country: Mapped[str] = mapped_column(String(120), nullable=False, default="")
+    country: Mapped[str] = mapped_column(String(120), nullable=False, default="India")
     city: Mapped[str] = mapped_column(String(120), nullable=False, default="")
     work_authorizations_json: Mapped[list[str]] = mapped_column(JSON, nullable=False, default=list)
     primary_domains_json: Mapped[list[str]] = mapped_column(JSON, nullable=False, default=list)
@@ -241,7 +241,7 @@ class Preference(Base):
     preferred_countries_json: Mapped[list[str]] = mapped_column(JSON, nullable=False, default=list)
     preferred_cities_json: Mapped[list[str]] = mapped_column(JSON, nullable=False, default=list)
     preferred_regions_json: Mapped[list[str]] = mapped_column(JSON, nullable=False, default=list)
-    compensation_currency: Mapped[str] = mapped_column(String(12), nullable=False, default="USD")
+    compensation_currency: Mapped[str] = mapped_column(String(12), nullable=False, default="INR")
     compensation_min: Mapped[float | None] = mapped_column(Float, nullable=True)
     compensation_preferred: Mapped[float | None] = mapped_column(Float, nullable=True)
     compensation_unit: Mapped[str] = mapped_column(String(32), nullable=False, default="annual")

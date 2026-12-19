@@ -40,12 +40,10 @@ Q2_PROFESSIONAL_STATUSES: tuple[str, ...] = (
     "Fresher",
     "Working professional",
     "Career switcher",
-    "Unemployed/Job seeker",
 )
 
 EXPERIENCED_STATUSES: tuple[str, ...] = (
     "Working professional",
-    "Career switcher",
 )
 
 # R3 Q3: Employment preference

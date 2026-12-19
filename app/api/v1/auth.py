@@ -2,7 +2,10 @@
 
 from __future__ import annotations
 
-from fastapi import APIRouter, Depends, Query, status
+import secrets
+
+from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response, status
+from fastapi.responses import RedirectResponse
 from sqlalchemy.orm import Session
 
 from app.api.v1.deps import (
@@ -12,6 +15,7 @@ from app.api.v1.deps import (
     get_oauth_provider_service,
 )
 from app.core.rate_limit import rate_limit_auth
+from app.core.config import get_web_settings
 from app.db.models import User
 from app.db.session import get_db
 from app.schemas.auth import (
@@ -32,6 +36,7 @@ from app.services.auth_service import (
     logout_token,
     register_user,
     to_user_out,
+    validate_oauth_state,
 )
 
 router = APIRouter(prefix="/auth", tags=["auth"])
@@ -77,10 +82,19 @@ def get_me(current_user: User = Depends(get_current_user)) -> UserOut:
 )
 def oauth_login(
     provider: str,
-    state: str | None = Query(default=None),
+    response: Response,
     oauth_service: OAuthProviderService = Depends(get_oauth_provider_service),
 ) -> OAuthLoginResponse:
-    auth_url, resolved_state = oauth_service.get_authorization_url(provider, state=state)
+    auth_url, resolved_state = oauth_service.get_authorization_url(provider)
+    response.set_cookie(
+        key=f"jobpilot_oauth_{provider.strip().lower()}",
+        value=resolved_state,
+        max_age=600,
+        httponly=True,
+        secure=get_web_settings().app_env == "production",
+        samesite="lax",
+        path="/api/v1/auth/oauth/",
+    )
     return OAuthLoginResponse(
         provider=provider.strip().lower(),
         authorization_url=auth_url,
@@ -90,17 +104,54 @@ def oauth_login(
 
 @router.get(
     "/oauth/{provider}/callback",
-    response_model=AuthTokenResponse,
     dependencies=[Depends(rate_limit_auth)],
 )
 def oauth_callback(
+    request: Request,
     provider: str,
-    code: str = Query(min_length=1),
+    code: str | None = Query(default=None),
     state: str | None = Query(default=None),
+    error: str | None = Query(default=None),
     db: Session = Depends(get_db),
     oauth_service: OAuthProviderService = Depends(get_oauth_provider_service),
-) -> AuthTokenResponse:
-    return complete_oauth_login(db, oauth_service, provider, code, state=state)
+) -> RedirectResponse:
+    provider_key = provider.strip().lower()
+    cookie_name = f"jobpilot_oauth_{provider_key}"
+    state_cookie = request.cookies.get(cookie_name)
+    if not state or not state_cookie or not secrets.compare_digest(state, state_cookie):
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail={"code": "OAUTH_STATE_MISMATCH", "message": "OAuth state validation failed. Restart sign-in."},
+        )
+    if not validate_oauth_state(provider_key, state):
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail={"code": "OAUTH_STATE_INVALID", "message": "OAuth state is invalid or expired. Restart sign-in."},
+        )
+
+    settings = get_web_settings()
+    callback_url = f"{settings.frontend_base_url.rstrip('/')}/auth/callback"
+    if error or not code:
+        redirect = RedirectResponse(f"{callback_url}?error=OAUTH_PROVIDER_CANCELLED", status_code=303)
+    else:
+        try:
+            auth_response = complete_oauth_login(db, oauth_service, provider_key, code, state=state)
+            redirect = RedirectResponse(
+                f"{callback_url}#access_token={auth_response.access_token}",
+                status_code=303,
+            )
+        except HTTPException as exc:
+            detail = exc.detail if isinstance(exc.detail, dict) else {}
+            error_code = str(detail.get("code") or "OAUTH_SIGN_IN_FAILED")
+            redirect = RedirectResponse(f"{callback_url}?error={error_code}", status_code=303)
+    redirect.delete_cookie(
+        key=cookie_name,
+        path="/api/v1/auth/oauth/",
+        secure=settings.app_env == "production",
+        httponly=True,
+        samesite="lax",
+    )
+    return redirect
 
 
 @router.delete("/delete-account", response_model=DeleteAccountResponse)

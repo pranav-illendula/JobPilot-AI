@@ -30,9 +30,9 @@
 
 ```markdown
 ### HANDOFF SNAPSHOT
-- **Last Updated:** 2026-12-19 18:50 IST
-- **Current Phase:** Phase 6 (M6) complete
-- **Overall Status:** Phases 1–6 COMPLETE & verified (`47 passed, 1 deselected`); no Git commit or push performed.
+- **Last Updated:** 2026-12-19 19:48 IST
+- **Current Phase:** Phase 6 (M6) complete; requested OAuth and India-first onboarding follow-up complete
+- **Overall Status:** Phases 1–6 and requested follow-up verified (`48 passed, 1 deselected`); frontend production build passes; no Git commit or push performed.
 
 #### What Was Completed
 - **Phase 1 (M1):** `docs/*`, `.env.example`, `requirements.txt`, `requirements-ml.txt`, `app/core/*`, `app/db/*` (21 tables), `app/schemas/{auth,onboarding,profile}.py`, `app/services/{auth,onboarding,profile}_service.py`, `app/api/v1/{deps,auth,onboarding,profile}.py`, `tests/test_auth_and_isolation.py` + `tests/test_onboarding_and_profile.py` -> **9/9 passed**.
@@ -41,19 +41,25 @@
 - **Phase 4 (M4 — Feed, Dashboard, Applications & FastAPI Entrypoint):** `app/schemas/{jobs,applications}.py`, `app/services/{job_feed_service,application_service}.py`, `app/api/v1/{jobs,dashboard,applications,router}.py`, `app/web.py`, `tests/test_feed_and_applications.py` -> **5/5 passed**.
 - **Phase 5 (M5 — Resume Intelligence, BYOK Keys, Notifications & Scheduler):** `app/schemas/{resumes,notifications}.py`, `app/services/{resume_parser_service,resume_tailor_service,resume_export_service,api_key_service,notification_service,scheduler_service}.py`, `app/api/v1/{resumes,settings,notifications}.py`, `tests/test_resume_intelligence.py` (**3/3 passed**) & `tests/test_notifications_and_scheduler.py` (**2/2 passed**).
 - **Phase 6 (M6 — Frontend, Containerization & Final Verification):** `frontend/` App Router UI, `Dockerfile`, `docker-compose.yml`, `.dockerignore`, and `tests/test_security_and_e2e.py` implemented and verified.
+- **Frontend Redesign:** Applied the downloaded `frontend-design` skill direction across auth, dashboard, opportunities, applications, resumes, notifications, profile, settings, and onboarding.
+- **OAuth & India-first Onboarding Follow-up:** Signed, provider-bound OAuth state and cookie validation; callback handoff to `/auth/callback`; user-facing provider errors; working-professional-only experience inputs; no Unemployed/Job seeker choice; selectable listing-backed country/city suggestions with India tech hubs; INR defaults and currency select; consent-gated resume upload with editable extracted skills/education; searchable NIRF 2024 + JoSAA 2026 institution snapshot with manual entry; Portfolio URL removed from onboarding. Updated `app/api/v1/{auth,onboarding}.py`, `app/core/{config,constants}.py`, `app/db/models.py`, `app/schemas/onboarding.py`, `app/services/{auth,onboarding}_service.py`, `frontend/app/{auth/callback,login,onboarding}/page.tsx`, `frontend/public/data/institutions.json`, `app/data/india_tech_cities.json`, and focused tests.
 - **Checkpoint Docs & Combined Verification:**
   - Updated `docs/ROADMAP.md`, `README.md`, and `AGENTS.md` for Phases 1–5 completion.
   - Combined Wave 3 suite (`.\.venv\Scripts\python.exe -m pytest tests/test_feed_and_applications.py tests/test_resume_intelligence.py tests/test_notifications_and_scheduler.py -v`): **10/10 passed**.
-  - Full combined suite (`.\.venv\Scripts\python.exe -m pytest tests/ -k "not test_real_latex_compilation_and_pdf_validation" -v`): **44 passed, 1 deselected**.
+  - Current focused OAuth/onboarding suite (`.\.venv\Scripts\python.exe -m pytest tests\test_auth_and_isolation.py tests\test_onboarding_and_profile.py -v`): **10/10 passed**.
+  - Current full suite (`.\.venv\Scripts\python.exe -m pytest tests\ -k "not test_real_latex_compilation_and_pdf_validation" -v`): **48 passed, 1 deselected**.
+  - Current frontend build (`Set-Location frontend; npm run build`): **passed**, including static prerender of `/auth/callback`.
 
 #### Exact Next Steps for Next Agent
-- Project implementation is complete.
+- OAuth endpoints are ready for configuration, but Google/GitHub credentials are not present in the local environment; add provider client IDs/secrets and register the documented localhost callback URLs to test a real provider login.
+- Frontend and API were responding at `http://localhost:3000/login` and `http://localhost:8000/health` during the latest check. Keep hostnames consistent (`localhost`, not `127.0.0.1`) for OAuth cookies.
 - Before a GitHub checkpoint, let the user review the final worktree.
-- Optional follow-up work: Docker image builds, real OAuth credentials, real SMTP configuration, official job-API credentials, and browser automation with Playwright.
+- Optional follow-up work: Docker image builds, real OAuth credentials, real SMTP configuration, and official job-API credentials.
 - Do not commit or push autonomously.
 
 #### Known Environment Quirks & Constraints
-- Legacy test `tests/test_resume_pipeline.py::test_real_latex_compilation_and_pdf_validation` fails in sandboxed Windows environments because MiKTeX `pdflatex.exe` hits a Windows registry access-denied error; this is an environment issue unrelated to the web platform.
+- Legacy test `tests/test_resume_pipeline.py::test_real_latex_compilation_and_pdf_validation` remains excluded from the full suite; prior runs on Windows reported MiKTeX registry access errors.
+- Workspace-wide `npm run lint` still reports unrelated existing violations in other frontend routes; targeted ESLint for the changed onboarding and auth pages passes.
 - Default embeddings/RAG run offline at `$0/month` (`EMBEDDING_BACKEND=auto` with local `sentence-transformers/all-MiniLM-L6-v2` and deterministic `numpy` TF-IDF fallback; `requirements-ml.txt` is optional). External LLM tailoring is strictly opt-in via user-supplied API key (`user_api_keys`, Fernet-encrypted).
 - Key-gated (`Adzuna`, `JSearch`, `USAJobs`) and ToS-restricted boards (`LinkedIn`, `Glassdoor`, `Indeed`, `Internshala`, `Wellfound`, `Naukri`) remain disabled unless official API keys are configured.
 ```
@@ -170,6 +176,7 @@
   - Deployment: `Dockerfile` (backend + frontend or multi-service) and `docker-compose.yml` (FastAPI + Next.js + PostgreSQL + optional Redis).
   - Security Audit & E2E Tests: `tests/test_security_and_e2e.py` verifying cross-user isolation, rate limits, upload validation, account deletion, and full running-website E2E user journey.
   - Final `README.md` update covering architecture, setup, local run, Docker run, env vars, test commands, and known limitations.
-- **Verification Gate:** `npm run build` passed in `frontend/`; `tests/test_security_and_e2e.py` passed `3/3`; full non-LaTeX suite passed `47 passed, 1 deselected`; live FastAPI `/health` and Next.js `/login` routes returned successfully on ports 8000 and 3000.
+- **Post-M6 User Follow-up:** OAuth state/callback hardening and frontend callback handoff; India-first onboarding defaults (India/INR), conditional working-professional experience fields, searchable country/city suggestions, consent-gated editable resume autofill for skills and education, NIRF/JoSAA institute search with manual entry, removal of Portfolio URL, and user-facing OAuth errors. Updated README setup guidance and this handoff. Current tests: `.\.venv\Scripts\python.exe -m pytest tests\test_auth_and_isolation.py tests\test_onboarding_and_profile.py -v` -> **10 passed**; full non-LaTeX suite -> **48 passed, 1 deselected**; `Set-Location frontend; npm run build` -> **passed**.
+- **Verification Gate:** `tests/test_security_and_e2e.py` passed `3/3`; live FastAPI `/health` and Next.js `/login` routes returned successfully on ports 8000 and 3000. Real Google/GitHub login still requires provider credentials and matching callback configuration.
 - **Phase-End Update Checklist:**
   - [x] Mark Phase 6 `[x] COMPLETE` and record final test/build results in Section 2 & Section 3.

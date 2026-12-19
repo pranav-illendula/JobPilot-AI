@@ -23,7 +23,7 @@ export default function SettingsPage(){
   async function deleteAccount(){if(!confirm("Delete the account and all candidate data permanently?"))return;const confirm_phrase=user?.oauth_provider?"DELETE":undefined;try{await api("/api/v1/auth/delete-account",{method:"DELETE",body:JSON.stringify({confirm:true,password:null,confirm_phrase})});await logout();router.replace("/register")}catch(e){setError(e instanceof Error?e.message:"Account deletion failed")}}
   if(!prefs)return <AppShell><div className="muted">Loading settings...</div></AppShell>;
   return <AppShell>
-    <h1 className="text-2xl font-black mb-6">Settings</h1>
+    <div className="mb-8 border-b border-[var(--line)] pb-6"><div className="eyebrow">Workspace controls</div><h1 className="display mt-2 text-5xl">Settings</h1></div>
     {error&&<div className="toast-error mb-4">{error}</div>} {saved&&<div className="mb-4 rounded-lg border border-green-200 bg-green-50 p-3 text-sm text-green-800">{saved}</div>}
     <div className="grid xl:grid-cols-2 gap-5">
       <section className="card p-5"><h2 className="font-black mb-4">Notification preferences</h2><div className="grid sm:grid-cols-2 gap-3">{[

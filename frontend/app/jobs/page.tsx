@@ -27,7 +27,7 @@ export default function JobsPage() {
     load();
   }
   return <AppShell>
-    <div className="flex justify-between items-end mb-5"><div><h1 className="text-2xl font-black">Job Feed</h1><p className="muted text-sm mt-1">Personalized opportunities and match scores</p></div></div>
+    <div className="mb-6 flex items-end justify-between border-b border-[var(--line)] pb-6"><div><div className="eyebrow">Live opportunity desk</div><h1 className="display mt-2 text-5xl">Opportunities</h1></div>{data&&<div className="hidden sm:block text-right"><div className="display text-4xl">{data.total}</div><div className="text-xs font-bold muted">roles in view</div></div>}</div>
     {error&&<div className="toast-error mb-4">{error}</div>}
     <div className="card p-4 mb-5 grid md:grid-cols-4 gap-3">
       <input className="field" placeholder="Search title or company" value={filters.search||""} onChange={e=>setFilters({...filters,search:e.target.value})}/>
@@ -39,12 +39,14 @@ export default function JobsPage() {
       <input className="field" type="number" min="0" max="100" placeholder="Minimum match %" value={filters.match_score_min||""} onChange={e=>setFilters({...filters,match_score_min:e.target.value})}/>
       <button className="btn primary" onClick={()=>load()}>Apply filters</button>
     </div>
-    {!data ? <div className="muted">Loading opportunities...</div> : data.items.length===0 ? <div className="card p-8 text-center muted">No matching jobs found.</div> : <div className="grid lg:grid-cols-2 gap-4">
-      {data.items.map((job:any)=><article key={job.id} className="card p-5">
-        <div className="flex justify-between gap-3"><div><h2 className="font-black">{job.title}</h2><p className="text-sm muted mt-1">{job.company_name} · {job.location}</p></div><span className="pill h-fit">{job.overall_score}% · {job.match_band}</span></div>
+    {!data ? <div className="muted">Loading opportunities...</div> : data.items.length===0 ? <div className="card p-8 text-center muted">No matching jobs found. Widen a filter or update your profile.</div> : <div className="grid lg:grid-cols-2 gap-4">
+      {data.items.map((job:any)=><article key={job.id} className="card overflow-hidden p-0">
+        <div className="flex justify-between gap-3 border-b border-[var(--line)] p-5"><div><h2 className="display text-[29px]">{job.title}</h2><p className="text-sm muted mt-2">{job.company_name} · {job.location}</p></div><div className="text-right"><div className="display text-4xl text-[var(--blue)]">{job.overall_score}</div><div className="text-[10px] font-black uppercase text-[var(--muted)]">{job.match_band}</div></div></div>
+        <div className="p-5">
         <div className="flex flex-wrap gap-2 mt-4 text-xs"><span className="pill">{job.opportunity_type}</span><span className="pill">{job.work_mode}</span><span className="pill">{job.technical_domain}</span></div>
         <p className="text-sm mt-4">{job.compensation_text}</p>
         <div className="flex gap-2 mt-5"><Link className="btn primary" href={`/jobs/${job.id}`}>View match</Link><button className="btn" onClick={()=>save(job.id)}>{job.is_saved?"Saved":"Save"}</button><button className="btn" onClick={()=>dismiss(job.id)}>Dismiss</button></div>
+        </div>
       </article>)}
     </div>}
   </AppShell>
