@@ -11,7 +11,7 @@ This roadmap follows the incremental 6-phase delivery plan (R1) with disjoint mo
   - Core utilities: `app/core/{config,constants,security,logging,rate_limit}.py`.
   - Relational ORM (21 tables): `app/db/{base,session,models}.py` (`UTCDateTime`, SQLite WAL/FK/busy_timeout, PostgreSQL portability).
   - Auth, 15Q Onboarding & Profile: `app/schemas/{auth,onboarding,profile}.py`, `app/services/{auth,onboarding,profile}_service.py`, `app/api/v1/{deps,auth,onboarding,profile}.py`.
-- **Verification Gate:** `tests/test_auth_and_isolation.py` (7/7 passed) and `tests/test_onboarding_and_profile.py` (2/2 passed) — **9/9 passed**, plus legacy non-LaTeX baseline tests passing.
+- **Verification Gate:** `tests/test_auth_and_isolation.py` (7/7 passed) and `tests/test_onboarding_and_profile.py` (2/2 passed) — **9/9 passed**.
 
 ---
 
@@ -30,25 +30,26 @@ This roadmap follows the incremental 6-phase delivery plan (R1) with disjoint mo
   - Eligibility & hybrid scoring: `app/services/eligibility_service.py` (independent hard eligibility rules never hidden by high weighted scores) and `app/services/matching_service.py` (exact 25/20/15/15/10/5/5/5 weights, 85–100 / 75–84 / 55–74 / <55 bands, 8 required explanation fields, non-blocking preferred skills, lazy-ensure helper).
   - Schemas & API: `app/schemas/matching.py`, `app/api/v1/matching.py` (`POST /api/v1/matching/recompute`, `GET /api/v1/matching/{job_id}`).
 - **Verification Gate:** `tests/test_hybrid_matching.py` — **4/4 passed**.
-- **Combined Phases 1–3 + Legacy Suite Status:** `pytest tests/ -k "not test_real_latex_compilation_and_pdf_validation" -v` — **34 passed, 1 deselected**.
 
 ---
 
-## Phase 4 (M4): Dashboard, Job Feed, Saved Jobs, Application Tracking & FastAPI Entrypoint — **PLANNED**
-- **Deliverables:**
-  - `app/services/job_feed_service.py` (dashboard summary counts, multi-facet filters, portable `NULLS LAST` sorting, lazy-ensure matching).
-  - `app/services/application_service.py` (`saved_jobs`/`applications` sync, 8 statuses, approved-tailored-resume gate, zero auto-submission).
-  - `app/api/v1/jobs.py`, `dashboard.py`, `applications.py`, `router.py`, and `app/web.py`.
-- **Verification Gate:** `tests/test_feed_and_applications.py`.
+## Phase 4 (M4): Dashboard, Job Feed, Saved Jobs, Application Tracking & FastAPI Entrypoint — **COMPLETE**
+- **Implemented Modules & Files:**
+  - Schemas: `app/schemas/{jobs,applications}.py`.
+  - Services: `app/services/job_feed_service.py` (dashboard summary counts, multi-facet filters, portable `NULLS LAST` sorting across SQLite/PostgreSQL, lazy-ensure matching, save/dismiss state) and `app/services/application_service.py` (`saved_jobs`/`applications` sync, all 8 statuses, manual notes, approved-tailored-resume attachment gate, zero auto-submission).
+  - API & Web Entrypoint: `app/api/v1/{jobs,dashboard,applications,router}.py` and `app/web.py` (`uvicorn app.web:app`, CORS, lifespan DB init + scheduler hooks, `/health`).
+- **Verification Gate:** `tests/test_feed_and_applications.py` — **5/5 passed**.
 
 ---
 
-## Phase 5 (M5): Resume Intelligence, User API Keys, Notifications & Scheduler — **PLANNED**
-- **Deliverables:**
-  - `app/services/resume_parser_service.py`, `resume_tailor_service.py`, `resume_export_service.py` (PDF/DOCX extraction, profile diff, local HF/TF-IDF RAG + optional user LLM key, anti-fabrication verifier, explicit review/approval gate, `reportlab` PDF & `python-docx` export).
-  - `app/services/api_key_service.py`, `notification_service.py`, `scheduler_service.py` (deduplicated notification categories, preferences, `BackgroundScheduler`, optional SMTP).
-  - `app/api/v1/resumes.py`, `settings.py`, `notifications.py`.
-- **Verification Gate:** `tests/test_resume_intelligence.py` and `tests/test_notifications_and_scheduler.py`.
+## Phase 5 (M5): Resume Intelligence, User API Keys, Notifications & Scheduler — **COMPLETE**
+- **Implemented Modules & Files:**
+  - Schemas: `app/schemas/{resumes,notifications}.py`.
+  - Resume Intelligence & BYOK Services: `app/services/{resume_parser_service,resume_tailor_service,resume_export_service,api_key_service}.py` (PDF/DOCX upload with `consent_accepted=true` gate, magic-byte & zip-bomb validation, profile comparison diff, local HF/TF-IDF RAG & optional BYOK external LLM tailoring with PII stripping, anti-fabrication verifier, mandatory `pending_review` -> explicit approval gate, `reportlab` PDF & `python-docx` export, Fernet-encrypted user API keys).
+  - Notifications & Automation: `app/services/{notification_service,scheduler_service}.py` (configurable frequencies, deterministic `dedup_key` deduplication, in-app notification center, optional SMTP hooks, `APScheduler` `BackgroundScheduler` + expired `revoked_tokens` pruning).
+  - API: `app/api/v1/{resumes,settings,notifications}.py`.
+- **Verification Gate:** `tests/test_resume_intelligence.py` (**3/3 passed**) and `tests/test_notifications_and_scheduler.py` (**2/2 passed**) — **5/5 passed**.
+- **Combined Phases 1–5 + Legacy Suite Status:** `.\.venv\Scripts\python.exe -m pytest tests/ -k "not test_real_latex_compilation_and_pdf_validation" -v` — **44 passed, 1 deselected**.
 
 ---
 

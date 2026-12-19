@@ -30,32 +30,27 @@
 
 ```markdown
 ### HANDOFF SNAPSHOT
-- **Last Updated:** 2026-12-19 18:22 IST
-- **Current Phase:** Ready for Wave 3 — Phase 4 (M4) & Phase 5 (M5)
-- **Overall Status:** Phases 1, 2 & 3 COMPLETE & verified (`34 passed, 1 deselected`); paused at GitHub checkpoint before Wave 3.
+- **Last Updated:** 2026-12-19 18:35 IST
+- **Current Phase:** Ready for Wave 4 — Phase 6 (M6: Next.js Frontend, Containerization, Security/E2E Verification & Final Docs)
+- **Overall Status:** Phases 1, 2, 3, 4 & 5 COMPLETE & verified (`44 passed, 1 deselected`); paused at Wave 3 GitHub checkpoint before Phase 6.
 
 #### What Was Completed
-- **Phase 1 (M1):**
-  - Docs: `docs/ARCHITECTURE.md`, `docs/DATABASE_SCHEMA.md`, `docs/ROADMAP.md`, `docs/API_COST_ANALYSIS.md`, `docs/JOB_SOURCE_ASSESSMENT.md`.
-  - Config & Deps: `.env.example`, `requirements.txt`, `requirements-ml.txt`.
-  - Core & DB: `app/core/{config,constants,logging,rate_limit,security}.py`, `app/db/{base,models,session}.py` (21 tables).
-  - Auth, Onboarding & Profile: `app/schemas/{auth,onboarding,profile}.py`, `app/services/{auth,onboarding,profile}_service.py`, `app/api/v1/{deps,auth,onboarding,profile}.py`.
-  - Verified Tests: `tests/test_auth_and_isolation.py` (7/7) & `tests/test_onboarding_and_profile.py` (2/2) -> **9/9 passed**.
-- **Phase 2 (M2 — Modular Discovery):**
-  - Files: `app/connectors/{base,remotive,himalayas,greenhouse,lever,ashby,rss_feeds,key_gated_stubs,registry}.py`, `app/schemas/discovery.py`, `app/services/{job_normalizer,discovery_service}.py`, `app/api/v1/discovery.py`, `tests/test_connectors_and_discovery.py`.
-  - Verified Tests: `tests/test_connectors_and_discovery.py` -> **7/7 passed**.
-- **Phase 3 (M3 — Hybrid AI Matching):**
-  - Files: `app/ai/{embeddings,llm_gateway}.py`, `app/schemas/matching.py`, `app/services/{eligibility,matching}_service.py`, `app/api/v1/matching.py`, `tests/test_hybrid_matching.py`.
-  - Verified Tests: `tests/test_hybrid_matching.py` -> **4/4 passed**.
+- **Phase 1 (M1):** `docs/*`, `.env.example`, `requirements.txt`, `requirements-ml.txt`, `app/core/*`, `app/db/*` (21 tables), `app/schemas/{auth,onboarding,profile}.py`, `app/services/{auth,onboarding,profile}_service.py`, `app/api/v1/{deps,auth,onboarding,profile}.py`, `tests/test_auth_and_isolation.py` + `tests/test_onboarding_and_profile.py` -> **9/9 passed**.
+- **Phase 2 (M2 — Modular Discovery):** `app/connectors/{base,remotive,himalayas,greenhouse,lever,ashby,rss_feeds,key_gated_stubs,registry}.py`, `app/schemas/discovery.py`, `app/services/{job_normalizer,discovery_service}.py`, `app/api/v1/discovery.py`, `tests/test_connectors_and_discovery.py` -> **7/7 passed**.
+- **Phase 3 (M3 — Hybrid AI Matching):** `app/ai/{embeddings,llm_gateway}.py`, `app/schemas/matching.py`, `app/services/{eligibility,matching}_service.py`, `app/api/v1/matching.py`, `tests/test_hybrid_matching.py` -> **4/4 passed**.
+- **Phase 4 (M4 — Feed, Dashboard, Applications & FastAPI Entrypoint):** `app/schemas/{jobs,applications}.py`, `app/services/{job_feed_service,application_service}.py`, `app/api/v1/{jobs,dashboard,applications,router}.py`, `app/web.py`, `tests/test_feed_and_applications.py` -> **5/5 passed**.
+- **Phase 5 (M5 — Resume Intelligence, BYOK Keys, Notifications & Scheduler):** `app/schemas/{resumes,notifications}.py`, `app/services/{resume_parser_service,resume_tailor_service,resume_export_service,api_key_service,notification_service,scheduler_service}.py`, `app/api/v1/{resumes,settings,notifications}.py`, `tests/test_resume_intelligence.py` (**3/3 passed**) & `tests/test_notifications_and_scheduler.py` (**2/2 passed**).
 - **Checkpoint Docs & Combined Verification:**
-  - Updated `docs/ROADMAP.md` and `README.md` for Phases 1–3 completion.
-  - Combined test suite (`.\.venv\Scripts\python.exe -m pytest tests/ -k "not test_real_latex_compilation_and_pdf_validation" -v`): **34 passed, 1 deselected**.
+  - Updated `docs/ROADMAP.md`, `README.md`, and `AGENTS.md` for Phases 1–5 completion.
+  - Combined Wave 3 suite (`.\.venv\Scripts\python.exe -m pytest tests/test_feed_and_applications.py tests/test_resume_intelligence.py tests/test_notifications_and_scheduler.py -v`): **10/10 passed**.
+  - Full combined suite (`.\.venv\Scripts\python.exe -m pytest tests/ -k "not test_real_latex_compilation_and_pdf_validation" -v`): **44 passed, 1 deselected**.
 
-#### Exact Next Steps for Next Agent (Wave 3)
-1. After the user reviews/commits/pushes the Phases 1–3 checkpoint to GitHub (`origin`: `https://github.com/pranav-illendula/JobPilot-AI`), begin **Wave 3**:
-   - **Phase 4 (M4):** Implement `app/schemas/{jobs,applications}.py`, `app/services/{job_feed_service,application_service}.py`, `app/api/v1/{jobs,dashboard,applications,router}.py`, `app/web.py`, and `tests/test_feed_and_applications.py`.
-   - **Phase 5 (M5):** Implement `app/schemas/{resumes,notifications}.py`, `app/services/{resume_parser_service,resume_tailor_service,resume_export_service,api_key_service,notification_service,scheduler_service}.py`, `app/api/v1/{resumes,settings,notifications}.py`, `tests/test_resume_intelligence.py`, and `tests/test_notifications_and_scheduler.py`.
-2. Run verification gates for M4 & M5, update `docs/ROADMAP.md`, `README.md`, and `AGENTS.md`, and pause for the Wave 3 GitHub checkpoint before **Phase 6 (M6)** (Next.js frontend, Docker, security & live-website E2E tests).
+#### Exact Next Steps for Next Agent (Phase 6 / M6)
+1. After the user reviews/commits/pushes the Phases 1–5 checkpoint to GitHub (`origin`: `https://github.com/pranav-illendula/JobPilot-AI`), implement **Phase 6 (M6)**:
+   - **Next.js App Router Frontend (`frontend/`):** TypeScript + Tailwind CSS UI covering auth/optional OAuth, account settings/deletion, 15-question conditional onboarding wizard, editable profile, dashboard summary & Job Feed (8 filters, 4 sort modes, actions, 8-part match breakdown), Resume Intelligence (consent checkbox, PDF/DOCX upload, profile compare, local HF/TF-IDF RAG vs optional BYOK LLM key toggle, review/approval & PDF/DOCX export), 8-status Application Tracker, and In-App Notification Center + Preferences.
+   - **Containerization:** `Dockerfile` and `docker-compose.yml` (FastAPI + Next.js + PostgreSQL + optional Redis).
+   - **Security & Live-Website E2E Verification:** `tests/test_security_and_e2e.py`, `npm run build` in `frontend/`, full `pytest` suite, and live running-website (`uvicorn` + Next.js) E2E verification.
+   - **Final Docs:** Update `README.md`, `docs/ROADMAP.md`, and `AGENTS.md` with Phase 6 `[x] COMPLETE` and final verification outputs.
 
 #### Known Environment Quirks & Constraints
 - Legacy test `tests/test_resume_pipeline.py::test_real_latex_compilation_and_pdf_validation` fails in sandboxed Windows environments because MiKTeX `pdflatex.exe` hits a Windows registry access-denied error; this is an environment issue unrelated to the web platform.
@@ -122,34 +117,43 @@
 ---
 
 ### Phase 4 (M4): Dashboard, Job Feed, Saved Jobs, Application Tracking & FastAPI Entrypoint
-- **Status:** `[ ] PLANNED`
+- **Status:** `[x] COMPLETE`
 - **Scope & Deliverables:**
-  - `app/services/job_feed_service.py`: Dashboard summary counts (total relevant, excellent, strong, stretch, newly discovered, upcoming deadlines), multi-facet filters (opportunity type, domain, location, work mode, compensation, experience, match score, company type), portable `NULLS LAST` sorting (highest match, latest posted, closest deadline, highest compensation), lazy-ensure matching, dismiss/save state.
-  - `app/services/application_service.py`: `saved_jobs` and `applications` sync, all 8 statuses (`Saved`, `Interested`, `Applied`, `Assessment`, `Interview`, `Offer`, `Rejected`, `Withdrawn`), manual notes & status updates, approved-tailored-resume attachment gate, strict prohibition on auto-submission without explicit authorization.
-  - `app/api/v1/jobs.py`, `app/api/v1/dashboard.py`, `app/api/v1/applications.py`, `app/api/v1/router.py`, and `app/web.py` (FastAPI app, CORS, rate-limiting middleware, startup/shutdown hooks).
-  - `app/schemas/` additions for feed, dashboard, and applications.
-- **Verification Gate:** `tests/test_feed_and_applications.py` + regression tests.
+  - `app/schemas/jobs.py` & `app/schemas/applications.py`.
+  - `app/services/job_feed_service.py`: Dashboard summary counts (`total_relevant`, `excellent`, `strong`, `stretch`, `ineligible_count`, `newly_discovered`, `upcoming_deadlines`, `saved_count`, `applied_count`, `unread_notifications`), multi-facet filters (opportunity type, domain, location, work mode, compensation, experience, match score, band, company type, verified/eligible/dismissed, search), portable `NULLS LAST` sorting across SQLite & PostgreSQL (`highest_match`, `latest_posted`, `closest_deadline`, `highest_compensation`), lazy-ensure matching, save/dismiss state.
+  - `app/services/application_service.py`: `saved_jobs` and `applications` sync, all 8 statuses (`Saved`, `Interested`, `Applied`, `Assessment`, `Interview`, `Offer`, `Rejected`, `Withdrawn`), manual notes & status updates, approved-tailored-resume attachment gate, strict prohibition on auto-submission.
+  - `app/api/v1/jobs.py`, `app/api/v1/dashboard.py`, `app/api/v1/applications.py`, `app/api/v1/router.py`, and `app/web.py` (FastAPI app, CORS, lifespan DB init + scheduler hooks, `/health`).
+  - `tests/test_feed_and_applications.py` & checkpoint updates in `docs/ROADMAP.md` and `README.md`.
+- **Verification Gate:**
+  - `.\.venv\Scripts\python.exe -m pytest tests/test_feed_and_applications.py -v` -> **5/5 passed**.
+  - Combined Wave 3: `.\.venv\Scripts\python.exe -m pytest tests/test_feed_and_applications.py tests/test_resume_intelligence.py tests/test_notifications_and_scheduler.py -v` -> **10/10 passed**.
+  - Combined suite: `.\.venv\Scripts\python.exe -m pytest tests/ -k "not test_real_latex_compilation_and_pdf_validation" -v` -> **44 passed, 1 deselected**.
+- **Known Limitations:** Next.js frontend UI, Dockerfiles, and live-website E2E tests are scheduled for Phase 6 (M6); legacy Windows MiKTeX test fails under sandbox registry permissions.
 - **Phase-End Update Checklist:**
-  - [ ] Confirm all M4 tests pass.
-  - [ ] Update `README.md` with API startup command (`uvicorn app.web:app`) and Phase 4 endpoints/limitations.
-  - [ ] Update Section 2 Handoff Snapshot before starting Phase 5.
+  - [x] Confirm all M4 tests pass (`5/5`).
+  - [x] Update `README.md` with API startup command (`uvicorn app.web:app`) and Phase 4 endpoints/limitations.
+  - [x] Update Section 2 Handoff Snapshot before starting Phase 6.
 
 ---
 
 ### Phase 5 (M5): Resume Intelligence, User API Keys, Notifications & Scheduler
-- **Status:** `[ ] PLANNED`
+- **Status:** `[x] COMPLETE`
 - **Scope & Deliverables:**
-  - `app/services/resume_parser_service.py`: PDF (`pymupdf`/`pypdf`) and DOCX (`python-docx`) upload with `consent_accepted=true` gate, magic-byte & zip-bomb validation, extraction of education, skills, experience, projects, certifications, achievements, and comparison diff against candidate profile.
-  - `app/services/resume_tailor_service.py`: Local Hugging Face embeddings + RAG tailoring by default (with deterministic template fallback); optional toggle accepting a user-supplied LLM API key; anti-fabrication verifier guaranteeing no invented experience/skills/achievements; mandatory `pending_review` -> candidate review & explicit approval before use.
-  - `app/services/resume_export_service.py`: `reportlab` PDF and `python-docx` DOCX export for approved tailored resumes.
-  - `app/services/api_key_service.py`: Per-user Fernet-encrypted storage of optional user-supplied LLM API keys (`user_api_keys`), masked display, instant deletion, zero cross-user visibility.
-  - `app/services/notification_service.py` & `app/services/scheduler_service.py`: Configurable frequencies for daily discovery, weekly summaries, high-match alerts, deadline reminders, and application follow-ups; deduplication against previously notified opportunities; in-app notification center + optional SMTP hooks; `APScheduler` (`SCHEDULER_ENABLED`).
-  - `app/api/v1/resumes.py`, `app/api/v1/settings.py`, `app/api/v1/notifications.py`.
-- **Verification Gate:** `tests/test_resume_intelligence.py` and `tests/test_notifications_and_scheduler.py`.
+  - `app/schemas/resumes.py` & `app/schemas/notifications.py`.
+  - `app/services/resume_parser_service.py`: PDF (`pymupdf`) and DOCX (`python-docx`) upload with `consent_accepted=true` gate, magic-byte & zip-bomb validation, extraction of education, skills, experience, projects, certifications, achievements, and comparison diff against candidate profile.
+  - `app/services/resume_tailor_service.py`: Local Hugging Face embeddings + RAG tailoring by default (with deterministic TF-IDF/template fallback); optional toggle accepting a user-supplied LLM API key with PII stripping; anti-fabrication verifier guaranteeing no invented experience/skills/achievements; mandatory `pending_review` -> candidate review & explicit approval before use.
+  - `app/services/resume_export_service.py`: `reportlab` PDF and `python-docx` DOCX export for approved tailored resumes (`403` until approved).
+  - `app/services/api_key_service.py`: Per-user Fernet-encrypted storage of optional user-supplied LLM API keys (`user_api_keys`), masked display (`key_hint`), instant deletion, zero cross-user visibility.
+  - `app/services/notification_service.py` & `app/services/scheduler_service.py`: Configurable frequencies (`daily_discovery`, `weekly_summary`, `high_match`, `deadline_reminder`, `application_followup`), deterministic `dedup_key` deduplication, in-app notification center + optional SMTP hooks, `APScheduler` (`SCHEDULER_ENABLED`), and expired `revoked_tokens` pruning.
+  - `app/api/v1/resumes.py`, `app/api/v1/settings.py`, `app/api/v1/notifications.py`, `tests/test_resume_intelligence.py`, and `tests/test_notifications_and_scheduler.py`.
+- **Verification Gate:**
+  - `.\.venv\Scripts\python.exe -m pytest tests/test_resume_intelligence.py tests/test_notifications_and_scheduler.py -v` -> **5/5 passed** (`3/3` resume intelligence + `2/2` notifications/scheduler).
+  - Combined suite: `.\.venv\Scripts\python.exe -m pytest tests/ -k "not test_real_latex_compilation_and_pdf_validation" -v` -> **44 passed, 1 deselected**.
+- **Known Limitations:** Heavy ML packages (`requirements-ml.txt`) are optional (falls back deterministically to `numpy` TF-IDF offline); SMTP email delivery requires configuring `SMTP_*` env vars; Next.js frontend UI for resume review/notifications is scheduled for Phase 6 (M6).
 - **Phase-End Update Checklist:**
-  - [ ] Confirm M5 test suites pass.
-  - [ ] Document `EMBEDDING_BACKEND`, `SCHEDULER_ENABLED`, `SMTP_*`, `FERNET_KEY` in `.env.example` and `README.md`.
-  - [ ] Update Section 2 Handoff Snapshot before starting Phase 6.
+  - [x] Confirm M5 test suites pass (`5/5`).
+  - [x] Document `EMBEDDING_BACKEND`, `SCHEDULER_ENABLED`, `SMTP_*`, `ENCRYPTION_KEY` in `.env.example` and `README.md`.
+  - [x] Update Section 2 Handoff Snapshot before starting Phase 6.
 
 ---
 
