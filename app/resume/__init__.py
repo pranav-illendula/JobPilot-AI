@@ -1,0 +1,1 @@
+"""Conservative LaTeX resume parsing, tailoring, compilation, and PDF validation."""

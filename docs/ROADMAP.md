@@ -1,0 +1,60 @@
+# AI CAREER MATCH — Implementation Roadmap (`docs/ROADMAP.md`)
+
+This roadmap follows the incremental 6-phase delivery plan (R1) with disjoint module boundaries and automated acceptance gates.
+
+---
+
+## Phase 1 (M1): Repository Inspection, Architecture, Auth, 15Q Onboarding & Profile DB — **COMPLETE**
+- **Implemented Modules & Files:**
+  - Technical docs: `docs/ARCHITECTURE.md`, `docs/DATABASE_SCHEMA.md`, `docs/ROADMAP.md`, `docs/API_COST_ANALYSIS.md`, `docs/JOB_SOURCE_ASSESSMENT.md`.
+  - Dependencies & env template: `requirements.txt`, `requirements-ml.txt`, `.env.example`.
+  - Core utilities: `app/core/{config,constants,security,logging,rate_limit}.py`.
+  - Relational ORM (21 tables): `app/db/{base,session,models}.py` (`UTCDateTime`, SQLite WAL/FK/busy_timeout, PostgreSQL portability).
+  - Auth, 15Q Onboarding & Profile: `app/schemas/{auth,onboarding,profile}.py`, `app/services/{auth,onboarding,profile}_service.py`, `app/api/v1/{deps,auth,onboarding,profile}.py`.
+- **Verification Gate:** `tests/test_auth_and_isolation.py` (7/7 passed) and `tests/test_onboarding_and_profile.py` (2/2 passed) — **9/9 passed**, plus legacy non-LaTeX baseline tests passing.
+
+---
+
+## Phase 2 (M2): Modular Job Discovery Engine — **COMPLETE**
+- **Implemented Modules & Files:**
+  - Free public connectors & pluggable stubs: `app/connectors/{base,remotive,himalayas,greenhouse,lever,ashby,rss_feeds,key_gated_stubs,registry}.py` (`robots.txt` compliance, rate limiting, timeouts, `httpx.MockTransport` support, key-gated stubs disabled without API keys).
+  - Normalization & verification: `app/services/job_normalizer.py` (marks unknown fields `"Unavailable"` / `None`, multi-currency normalization, 16-domain classification, fraud screening) and `app/services/discovery_service.py` (SSRF-guarded URL verification, stale listing refresh & expiry, cross-source deduplication preferring official ATS sources, fault isolation).
+  - Schemas & API: `app/schemas/discovery.py`, `app/api/v1/discovery.py` (`POST /api/v1/discovery/run`, `GET /api/v1/discovery/sources`).
+- **Verification Gate:** `tests/test_connectors_and_discovery.py` — **7/7 passed**.
+
+---
+
+## Phase 3 (M3): Hybrid AI Matching Engine & Embeddings Abstraction — **COMPLETE**
+- **Implemented Modules & Files:**
+  - AI & embeddings layer: `app/ai/embeddings.py` (`EMBEDDING_BACKEND=auto|hf|tfidf` with local Hugging Face `all-MiniLM-L6-v2` and deterministic `numpy` TF-IDF offline fallback) and `app/ai/llm_gateway.py` (local RAG + optional user-key Gemini/OpenAI/Anthropic gateway with PII minimization).
+  - Eligibility & hybrid scoring: `app/services/eligibility_service.py` (independent hard eligibility rules never hidden by high weighted scores) and `app/services/matching_service.py` (exact 25/20/15/15/10/5/5/5 weights, 85–100 / 75–84 / 55–74 / <55 bands, 8 required explanation fields, non-blocking preferred skills, lazy-ensure helper).
+  - Schemas & API: `app/schemas/matching.py`, `app/api/v1/matching.py` (`POST /api/v1/matching/recompute`, `GET /api/v1/matching/{job_id}`).
+- **Verification Gate:** `tests/test_hybrid_matching.py` — **4/4 passed**.
+- **Combined Phases 1–3 + Legacy Suite Status:** `pytest tests/ -k "not test_real_latex_compilation_and_pdf_validation" -v` — **34 passed, 1 deselected**.
+
+---
+
+## Phase 4 (M4): Dashboard, Job Feed, Saved Jobs, Application Tracking & FastAPI Entrypoint — **PLANNED**
+- **Deliverables:**
+  - `app/services/job_feed_service.py` (dashboard summary counts, multi-facet filters, portable `NULLS LAST` sorting, lazy-ensure matching).
+  - `app/services/application_service.py` (`saved_jobs`/`applications` sync, 8 statuses, approved-tailored-resume gate, zero auto-submission).
+  - `app/api/v1/jobs.py`, `dashboard.py`, `applications.py`, `router.py`, and `app/web.py`.
+- **Verification Gate:** `tests/test_feed_and_applications.py`.
+
+---
+
+## Phase 5 (M5): Resume Intelligence, User API Keys, Notifications & Scheduler — **PLANNED**
+- **Deliverables:**
+  - `app/services/resume_parser_service.py`, `resume_tailor_service.py`, `resume_export_service.py` (PDF/DOCX extraction, profile diff, local HF/TF-IDF RAG + optional user LLM key, anti-fabrication verifier, explicit review/approval gate, `reportlab` PDF & `python-docx` export).
+  - `app/services/api_key_service.py`, `notification_service.py`, `scheduler_service.py` (deduplicated notification categories, preferences, `BackgroundScheduler`, optional SMTP).
+  - `app/api/v1/resumes.py`, `settings.py`, `notifications.py`.
+- **Verification Gate:** `tests/test_resume_intelligence.py` and `tests/test_notifications_and_scheduler.py`.
+
+---
+
+## Phase 6 (M6): Next.js Frontend, Containerization, Security/E2E Verification & Final Docs — **PLANNED**
+- **Deliverables:**
+  - Responsive Next.js App Router (`TypeScript` + Tailwind CSS) frontend under `frontend/`.
+  - `Dockerfile` and `docker-compose.yml` (FastAPI + Next.js + PostgreSQL + optional Redis).
+  - Comprehensive security & live-website end-to-end verification (`tests/test_security_and_e2e.py`) and final `README.md`.
+- **Verification Gate:** `npm run build`, full pytest suite, and live running-website E2E walkthrough.

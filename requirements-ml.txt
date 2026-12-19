@@ -1,0 +1,6 @@
+# Optional Heavy Local ML Stack (install when running local Hugging Face embeddings/RAG)
+# For CPU/GPU environments without local weights cached, the platform automatically falls
+# back to deterministic numpy TF-IDF + cosine similarity when these are not installed.
+sentence-transformers>=3.0.0
+transformers>=4.44.0
+torch>=2.4.0

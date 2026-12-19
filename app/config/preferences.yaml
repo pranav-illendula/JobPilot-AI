@@ -1,0 +1,111 @@
+# Configurable Matching, Discovery, Resume, and Notification Preferences
+
+scoring:
+  weights:
+    technical_skill_alignment: 0.30
+    eligibility_match: 0.20
+    role_relevance: 0.15
+    organization_quality: 0.15
+    stipend_preference: 0.10
+    deadline_availability: 0.10
+  thresholds:
+    strong_match_min: 75.0
+    stretch_opportunity_min: 55.0
+
+domains:
+  # Equal weight within role relevance for all 6 target domains
+  target_domains:
+    - "Artificial Intelligence / Machine Learning"
+    - "Generative AI / LLMs"
+    - "Data Science"
+    - "Computer Vision"
+    - "Natural Language Processing"
+    - "AI Agents"
+  equal_priority: true
+
+preferences:
+  remote_only_india: true
+  prefer_paid: true
+  include_unpaid: true
+  preferred_duration_min_months: 2
+  preferred_duration_max_months: 6
+  urgent_deadline_days: 7
+
+discovery:
+  request_timeout_seconds: 15
+  rate_limit_delay_seconds: 1.5
+  respect_robots_txt: true
+  max_results_per_source: 25
+  search_queries:
+    - "AI ML intern remote India"
+    - "Generative AI LLM intern remote"
+    - "Data Science intern remote India"
+    - "Computer Vision intern remote"
+    - "NLP intern remote"
+    - "AI Agent intern remote"
+    - "Research internship AI machine learning India"
+  sources:
+    internshala:
+      enabled: true
+    linkedin:
+      enabled: true
+    wellfound:
+      enabled: true
+    indeed:
+      enabled: true
+    naukri:
+      enabled: true
+    company_careers:
+      enabled: true
+      # Public JSON career boards (Greenhouse / Lever / Ashby / Remotive / Himalayas)
+      greenhouse_boards:
+        - "anthropic"
+        - "scaleai"
+        - "huggingface"
+        - "weightsandbiases"
+        - "sarvamai"
+      lever_boards:
+        - "mistral"
+        - "cohere"
+      ashby_boards:
+        - "perplexity"
+        - "cursor"
+      remote_feeds:
+        - "https://remotive.com/api/remote-jobs?category=software-dev"
+        - "https://remotive.com/api/remote-jobs?category=data"
+        - "https://himalayas.app/jobs/api?limit=50"
+    government_portals:
+      enabled: true
+      urls:
+        - name: "DRDO"
+          url: "https://www.drdo.gov.in/drdo/whats-new"
+        - name: "NITI Aayog"
+          url: "https://www.niti.gov.in/internship"
+        - name: "AICTE Internship"
+          url: "https://internship.aicte-india.org/"
+        - name: "IndiaAI"
+          url: "https://indiaai.gov.in/"
+    academic_portals:
+      enabled: true
+      urls:
+        - name: "IISc"
+          url: "https://iisc.ac.in/admissions/internship/"
+        - name: "IIT Madras"
+          url: "https://ssp.iitm.ac.in/"
+        - name: "IIT Bombay"
+          url: "https://www.iitb.ac.in/en/education/internship"
+        - name: "IIT Delhi"
+          url: "https://academics.iitd.ac.in/"
+        - name: "IIIT Hyderabad"
+          url: "https://www.iiit.ac.in/admissions/internship/"
+
+notifications:
+  schedule_time_ist: "10:00"
+  timezone: "Asia/Kolkata"
+  top_n_email: 10
+  send_on_zero_new: true
+  send_on_failure: true
+
+google_workspace:
+  drive_root_folder: "AI_JobAgent"
+  master_sheet_name: "Master_Internship_Tracker"

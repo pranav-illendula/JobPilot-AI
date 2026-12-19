@@ -1,0 +1,116 @@
+# Authoritative Candidate Profile (mirrors templates/Original_Resume.tex)
+# Contact details are inserted locally into LaTeX and NEVER sent unnecessarily to LLMs.
+
+candidate:
+  full_name: "Pranav Illendula"
+  location: "Hyderabad, India"
+  nationality: "Indian citizen"
+  phone: "+91-90323-23525"
+  email: "pranav.illendula@gmail.com"
+  linkedin: "https://linkedin.com/in/pranav-illendula2006"
+  github: "https://github.com/pranav-illendula"
+
+education:
+  degree: "Bachelor of Technology"
+  branch: "Artificial Intelligence and Data Science"
+  institution: "Indian Institute of Information Technology, Design and Manufacturing Kurnool"
+  institution_short: "IIITDM Kurnool"
+  start_date: "Aug 2024"
+  expected_graduation: "May 2028"
+  current_year: 3
+  current_semester: 5
+  cgpa: 7.6
+  cgpa_scale: 10.0
+
+availability:
+  status: "Immediately"
+  work_mode_required: "Remote (India eligible)"
+  open_to_part_time: true
+  open_to_full_time: true
+  preferred_duration_months: [2, 6]
+  open_to_any_duration: true
+
+documents_available:
+  - "Bonafide certificate"
+  - "Academic grade sheets / transcripts"
+  - "No Objection Certificate (NOC)"
+
+experience:
+  - role: "AI/ML Intern"
+    organization: "Excelerate Organization"
+    work_mode: "Remote"
+    dates: "Feb 2026 -- Jun 2026"
+    bullets:
+      - "Analyzed digital marketing campaign performance to evaluate acquisition efficiency and cost-effectiveness, identifying high-spend, low-conversion campaigns."
+      - "Delivered data-driven recommendations for budget reallocation and improved visitor acquisition efficiency."
+
+skills:
+  programming_languages:
+    - "Python"
+    - "C++"
+    - "C"
+    - "SQL"
+  backend_and_development:
+    - "FastAPI"
+    - "REST APIs"
+    - "Docker"
+    - "Docker Compose"
+    - "Git"
+    - "GitHub"
+  ai_and_deep_learning:
+    - "Large Language Models (LLMs)"
+    - "Gemini API"
+    - "Prompt Engineering"
+    - "AI Agents"
+    - "NLP"
+    - "Transformers"
+    - "Multimodal AI"
+    - "Graph Neural Networks (GNNs)"
+    - "RAG"
+  machine_learning:
+    - "PyTorch"
+    - "PyTorch Geometric"
+    - "TensorFlow/Keras"
+    - "Scikit-learn"
+    - "Vision Transformers (ViT)"
+    - "YOLOv8"
+    - "OpenCV"
+    - "Hugging Face Transformers"
+    - "ESM-2"
+  databases_and_tools:
+    - "MySQL"
+    - "Oracle Database"
+    - "Redis"
+    - "SQLite"
+    - "RDKit"
+    - "Tkinter"
+    - "Streamlit"
+  cs_fundamentals:
+    - "Data Structures and Algorithms"
+    - "Object-Oriented Programming"
+    - "DBMS"
+
+projects:
+  - id: "safeslicesql"
+    title: "SafeSliceSQL -- MySQL Database Reduction Tool"
+    year: "2026"
+    github_url: "https://github.com/bathulasairamya/SafeSliceSQL"
+    tech_stack: ["Python", "MySQL", "SQL", "Graph Algorithms", "Tkinter", "Pytest"]
+    domains: ["Data Science", "Database Engineering", "Backend"]
+  - id: "visilite"
+    title: "VisiLite -- Privacy-Preserving Browser Agent Prototype"
+    year: "2026"
+    github_url: "https://github.com/pranav-illendula/VisiLite-Prototype"
+    tech_stack: ["Python", "FastAPI", "OCR", "DOM Processing", "LLMs", "Chrome Extension", "Docker Compose"]
+    domains: ["AI Agents", "Generative AI / LLMs", "Computer Vision"]
+  - id: "cold_start_dti"
+    title: "Cold-Start Drug--Target Interaction Prediction"
+    year: "2026"
+    github_url: "https://github.com/pranav-illendula/Cold-Start-Drug-Target-Interaction-Prediction"
+    tech_stack: ["Python", "PyTorch", "PyTorch Geometric", "GINEConv", "ESM-2", "RDKit", "Scikit-learn"]
+    domains: ["Artificial Intelligence / Machine Learning", "Research", "NLP"]
+
+achievements:
+  - "6th Place -- Agentica 2.0 Hackathon, IIIT Sri City: Developed Civility.ai as part of Team ByteBuilders."
+  - "Competitive Programming: Solved 500+ problems on CodeChef; achieved a 1400+ (2-Star) rating."
+  - "Contributor, NEC'24 Basic Track, E-Cell IIT Bombay."

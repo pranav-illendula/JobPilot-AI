@@ -1,0 +1,157 @@
+# AGENTS.md — AI CAREER MATCH Execution Guide & Phase Handoff Log
+
+> **Purpose:** Single source of truth for any AI coding agent working on **AI CAREER MATCH** (`c:\Users\prana\AI Job agent`).
+> Every agent **must** read this file, `docs/ARCHITECTURE.md`, and `docs/ROADMAP.md` before writing code, and **must update this file** after completing—or pausing mid-way through—any phase.
+
+---
+
+## 1. Mandatory Agent Operating Rules
+
+1. **Incremental Phased Execution:** Follow Phases 1–6 in order. Do not skip verification gates.
+2. **Legacy CLI Preservation & Isolation:**
+   - Keep the existing single-user CLI (`app/main.py`, `app/config/*.yaml`, `app/storage/*`, `app/integrations/google_*`, `app/resume/latex_*`) intact and passing existing tests.
+   - **Strict boundary:** The multi-user web platform (`app/core/*`, `app/db/*`, `app/api/v1/*`, `app/services/*`, `app/connectors/*`, `app/ai/*`, `frontend/`) must **never** read `app/config/profile.yaml`, `app/config/preferences.yaml`, or `templates/Original_Resume.tex`.
+3. **Human-in-the-Loop & Security Non-Negotiables:**
+   - Never auto-submit job applications.
+   - Never fabricate job listings, API availability, compensation, or resume claims.
+   - Tailored resumes must use the candidate's uploaded resume + DB profile as source of truth and remain `pending_review` until explicit candidate approval.
+   - Enforce strict `user_id` isolation across all user-owned DB tables and disk paths (`data/uploads/{user_id}/`, `data/tailored/{user_id}/`).
+   - Never commit or push to Git autonomously (`git commit` / `git push` are user-controlled at phase checkpoints).
+4. **Mandatory `AGENTS.md` Update Rule (End of Every Phase or Mid-Phase Pause):**
+   Before ending a phase or handing off work, the active agent **must** update:
+   - The **Phase Checklist & Status** in Section 3 (files created/edited, exact test commands run, pass/fail counts, known limitations).
+   - The **Active Handoff Message for Next Agent** in Section 2 with exact resume instructions in case tokens/context run out mid-phase.
+
+---
+
+## 2. Active Handoff Message for Next Agent
+
+> **Update this block whenever a phase completes, a checkpoint pauses, or you are stopping mid-phase.**
+
+```markdown
+### HANDOFF SNAPSHOT
+- **Last Updated:** 2026-12-19 18:18 IST
+- **Current Phase:** Wave 2 — Phase 2 (M2: Discovery) & Phase 3 (M3: Hybrid Matching)
+- **Overall Status:** Phase 1 COMPLETE & verified; Phase 2 & Phase 3 implementation files written and awaiting final verification gate.
+
+#### What Was Completed
+- **Phase 1 (M1):**
+  - Docs: `docs/ARCHITECTURE.md`, `docs/DATABASE_SCHEMA.md`, `docs/ROADMAP.md`, `docs/API_COST_ANALYSIS.md`, `docs/JOB_SOURCE_ASSESSMENT.md`.
+  - Config & Deps: `.env.example`, `requirements.txt`, `requirements-ml.txt`.
+  - Core & DB: `app/core/{config,constants,logging,rate_limit,security}.py`, `app/db/{base,models,session}.py` (21 tables).
+  - Auth, Onboarding & Profile: `app/schemas/{auth,onboarding,profile}.py`, `app/services/{auth,onboarding,profile}_service.py`, `app/api/v1/{deps,auth,onboarding,profile}.py`.
+  - Verified Tests: `tests/test_auth_and_isolation.py` and `tests/test_onboarding_and_profile.py` (9/9 passing) + 12/12 legacy non-LaTeX tests passing.
+- **Phase 2 & Phase 3 (files present on disk; run pytest to confirm gate):**
+  - Connectors & Discovery: `app/connectors/{base,remotive,himalayas,greenhouse,lever,ashby,rss_feeds,key_gated_stubs,registry}.py`, `app/schemas/discovery.py`, `app/services/{job_normalizer,discovery_service}.py`, `app/api/v1/discovery.py`, `tests/test_connectors_and_discovery.py`.
+  - AI & Hybrid Matching: `app/ai/{embeddings,llm_gateway}.py`, `app/schemas/matching.py`, `app/services/{eligibility,matching}_service.py`, `app/api/v1/matching.py`, `tests/test_hybrid_matching.py`.
+
+#### Exact Next Steps for Next Agent
+1. Run the Phase 2 & Phase 3 test suites first:
+   - `.\.venv\Scripts\python.exe -m pytest tests/test_connectors_and_discovery.py tests/test_hybrid_matching.py`
+   - Also run regression check: `.\.venv\Scripts\python.exe -m pytest tests/test_auth_and_isolation.py tests/test_onboarding_and_profile.py`
+2. If Phase 2 & 3 tests pass, mark Phases 2 and 3 `[x] COMPLETE` in Section 3 below, update `README.md` / `.env.example` if needed, and pause for the user's GitHub checkpoint before starting Phase 4.
+3. Begin **Phase 4 (M4)** (Dashboard, Job Feed, Saved Jobs, Application Tracking, `app/web.py`) followed by **Phase 5 (M5)** (Resume Intelligence, BYOK API Keys, Notifications, Scheduler) and **Phase 6 (M6)** (Next.js Frontend, Docker, Security/E2E tests, final `README.md`).
+
+#### Known Environment Quirks & Constraints
+- Legacy test `tests/test_resume_pipeline.py::test_real_latex_compilation_and_pdf_validation` fails in sandboxed Windows environments because MiKTeX `pdflatex.exe` hits a Windows registry access-denied error; this is an environment issue unrelated to the web platform.
+- Default embeddings/RAG must work offline at `$0/month` (`EMBEDDING_BACKEND=auto` with local `sentence-transformers/all-MiniLM-L6-v2` and deterministic `numpy` TF-IDF fallback). External LLM tailoring is strictly opt-in via user-supplied API key (`user_api_keys`, Fernet-encrypted).
+```
+
+---
+
+## 3. Detailed Phase-by-Phase Work Breakdown
+
+### Phase 1 (M1): Repository Inspection, Architecture, Auth, 15Q Onboarding & Profile DB
+- **Status:** `[x] COMPLETE`
+- **Scope & Deliverables:**
+  - Inspect legacy repository, preserve CLI compatibility, and document architecture (`docs/ARCHITECTURE.md`, `docs/DATABASE_SCHEMA.md`, `docs/ROADMAP.md`, `docs/API_COST_ANALYSIS.md`, `docs/JOB_SOURCE_ASSESSMENT.md`).
+  - Merged dependencies (`requirements.txt`, optional `requirements-ml.txt`) and documented environment template (`.env.example`).
+  - Core utilities (`app/core/`): `WebSettings`, canonical R3/R5/R6 constants, Argon2id + HS256 JWT (`jti` revocation) + Fernet encryption + SSRF/upload validation, secret-redacting logger, sliding-window rate limiter.
+  - Database (`app/db/`): 21 SQLAlchemy 2.x tables covering Users, OnboardingResponses, CandidateProfiles, Skills, CandidateSkills, Education, Experience, Preferences, Companies, JobSources, JobListings, JobSkills, MatchResults, SavedJobs, Applications, UploadedResumes, TailoredResumes, UserApiKeys, Notifications, NotificationPreferences, RevokedTokens.
+  - API & Services: Registration, login, logout, optional OAuth2 (`501 OAUTH_NOT_CONFIGURED` when unconfigured), account deletion (DB cascade + disk purge), 15-question onboarding (partial saves, conditional Q2/Q5/Q12, primary/secondary domain extraction, `onboarding_completed` gate), editable profile CRUD.
+- **Verification Gate:** `tests/test_auth_and_isolation.py`, `tests/test_onboarding_and_profile.py` (9/9 passing), plus non-LaTeX legacy tests (12/12 passing).
+- **Known Limitations:** OAuth requires provider client ID/secret in `.env` to activate; otherwise cleanly returns `501`.
+
+---
+
+### Phase 2 (M2): Modular Job Discovery Engine
+- **Status:** `[~] IN PROGRESS (Code written; run verification gate)`
+- **Scope & Deliverables:**
+  - `app/connectors/base.py`: `BaseConnector` respecting `robots.txt`, rate limits, retries, timeouts, and `MockTransport` support for deterministic testing.
+  - Free public/unauthenticated connectors: `remotive.py`, `himalayas.py`, `greenhouse.py`, `lever.py`, `ashby.py`, `rss_feeds.py`.
+  - Key-gated pluggable stubs: `key_gated_stubs.py` (clearly marked unconfigured/unavailable without fabricating data) + `registry.py`.
+  - `app/services/job_normalizer.py`: Standard job schema normalization (unknown fields marked `"Unavailable"` / `None`), multi-currency normalization, 16-domain classification, fraud screening.
+  - `app/services/discovery_service.py`: Candidate-query search, SSRF-safe URL liveness verification, stale listing refresh & expiry detection, cross-source deduplication (preferring official ATS sources), fault isolation so one failing connector never breaks discovery.
+  - `app/schemas/discovery.py` & `app/api/v1/discovery.py`: `POST /api/v1/discovery/run`, `GET /api/v1/discovery/sources`.
+- **Verification Gate:** `tests/test_connectors_and_discovery.py`.
+- **Phase-End Update Checklist:**
+  - [ ] Confirm `tests/test_connectors_and_discovery.py` passes.
+  - [ ] Update `README.md` and `.env.example` with any discovery env vars/limitations.
+  - [ ] Update Section 2 Handoff Snapshot before starting Phase 4.
+
+---
+
+### Phase 3 (M3): Hybrid AI Matching Engine & Embeddings Abstraction
+- **Status:** `[~] IN PROGRESS (Code written; run verification gate)`
+- **Scope & Deliverables:**
+  - `app/ai/embeddings.py`: `EMBEDDING_BACKEND=auto|hf|tfidf` — local Hugging Face `all-MiniLM-L6-v2` with deterministic `numpy` TF-IDF + cosine similarity offline fallback.
+  - `app/ai/llm_gateway.py`: Local RAG + optional user-supplied API key gateway (Gemini / OpenAI / Anthropic) with PII minimization before external calls.
+  - `app/services/eligibility_service.py`: Deterministic hard eligibility rules (location restrictions, work authorization, mandatory qualifications, mandatory experience, other explicit rules) surfaced independently of weighted score.
+  - `app/services/matching_service.py`: Exact 100% weights (Technical skills 25%, Domain relevance 20%, Experience & eligibility 15%, Location & work mode 15%, Compensation 10%, Education 5%, Availability & duration 5%, Organization preferences 5%), bands (85–100 Excellent, 75–84 Strong, 55–74 Stretch, <55 Low relevance), and all 8 required explanation fields (overall score, why matched, matching skills, missing skills, eligibility assessment, fresher suitability, potential concerns, recommended preparation). Does not reject roles solely for missing preferred skills.
+  - `app/schemas/matching.py` & `app/api/v1/matching.py`.
+- **Verification Gate:** `tests/test_hybrid_matching.py`.
+- **Phase-End Update Checklist:**
+  - [ ] Confirm `tests/test_hybrid_matching.py` passes.
+  - [ ] Verify hard-eligibility failure is never hidden by high weighted score.
+  - [ ] Update Section 2 Handoff Snapshot before starting Phase 4.
+
+---
+
+### Phase 4 (M4): Dashboard, Job Feed, Saved Jobs, Application Tracking & FastAPI Entrypoint
+- **Status:** `[ ] PLANNED`
+- **Scope & Deliverables:**
+  - `app/services/job_feed_service.py`: Dashboard summary counts (total relevant, excellent, strong, stretch, newly discovered, upcoming deadlines), multi-facet filters (opportunity type, domain, location, work mode, compensation, experience, match score, company type), portable `NULLS LAST` sorting (highest match, latest posted, closest deadline, highest compensation), lazy-ensure matching, dismiss/save state.
+  - `app/services/application_service.py`: `saved_jobs` and `applications` sync, all 8 statuses (`Saved`, `Interested`, `Applied`, `Assessment`, `Interview`, `Offer`, `Rejected`, `Withdrawn`), manual notes & status updates, approved-tailored-resume attachment gate, strict prohibition on auto-submission without explicit authorization.
+  - `app/api/v1/jobs.py`, `app/api/v1/dashboard.py`, `app/api/v1/applications.py`, `app/api/v1/router.py`, and `app/web.py` (FastAPI app, CORS, rate-limiting middleware, startup/shutdown hooks).
+  - `app/schemas/` additions for feed, dashboard, and applications.
+- **Verification Gate:** `tests/test_feed_and_applications.py` + regression tests.
+- **Phase-End Update Checklist:**
+  - [ ] Confirm all M4 tests pass.
+  - [ ] Update `README.md` with API startup command (`uvicorn app.web:app`) and Phase 4 endpoints/limitations.
+  - [ ] Update Section 2 Handoff Snapshot before starting Phase 5.
+
+---
+
+### Phase 5 (M5): Resume Intelligence, User API Keys, Notifications & Scheduler
+- **Status:** `[ ] PLANNED`
+- **Scope & Deliverables:**
+  - `app/services/resume_parser_service.py`: PDF (`pymupdf`/`pypdf`) and DOCX (`python-docx`) upload with `consent_accepted=true` gate, magic-byte & zip-bomb validation, extraction of education, skills, experience, projects, certifications, achievements, and comparison diff against candidate profile.
+  - `app/services/resume_tailor_service.py`: Local Hugging Face embeddings + RAG tailoring by default (with deterministic template fallback); optional toggle accepting a user-supplied LLM API key; anti-fabrication verifier guaranteeing no invented experience/skills/achievements; mandatory `pending_review` -> candidate review & explicit approval before use.
+  - `app/services/resume_export_service.py`: `reportlab` PDF and `python-docx` DOCX export for approved tailored resumes.
+  - `app/services/api_key_service.py`: Per-user Fernet-encrypted storage of optional user-supplied LLM API keys (`user_api_keys`), masked display, instant deletion, zero cross-user visibility.
+  - `app/services/notification_service.py` & `app/services/scheduler_service.py`: Configurable frequencies for daily discovery, weekly summaries, high-match alerts, deadline reminders, and application follow-ups; deduplication against previously notified opportunities; in-app notification center + optional SMTP hooks; `APScheduler` (`SCHEDULER_ENABLED`).
+  - `app/api/v1/resumes.py`, `app/api/v1/settings.py`, `app/api/v1/notifications.py`.
+- **Verification Gate:** `tests/test_resume_intelligence.py` and `tests/test_notifications_and_scheduler.py`.
+- **Phase-End Update Checklist:**
+  - [ ] Confirm M5 test suites pass.
+  - [ ] Document `EMBEDDING_BACKEND`, `SCHEDULER_ENABLED`, `SMTP_*`, `FERNET_KEY` in `.env.example` and `README.md`.
+  - [ ] Update Section 2 Handoff Snapshot before starting Phase 6.
+
+---
+
+### Phase 6 (M6): Next.js Frontend, Containerization, Security/E2E Verification & Final Docs
+- **Status:** `[ ] PLANNED`
+- **Scope & Deliverables:**
+  - `frontend/` (Next.js App Router, TypeScript, Tailwind CSS):
+    - Registration / login / optional OAuth UI + account settings & data deletion.
+    - 15-question onboarding wizard (conditional Q2/Q5/Q12 fields, custom domains, skill proficiencies, partial save/skip) + editable profile page.
+    - Dashboard overview (counts & deadlines), Job Feed (cards, 8 filters, 4 sort modes, actions: save, dismiss, mark applied, track status, notes, open original URL, request tailored resume), and full 8-part Match Breakdown drawer/view.
+    - Resume Intelligence view (consent checkbox, PDF/DOCX upload, profile comparison diff, local HF+RAG default vs optional BYOK LLM API key toggle, side-by-side tailored resume review & explicit approval, PDF/DOCX download).
+    - Application Tracker across all 8 statuses.
+    - In-App Notification Center & Notification Frequency Preferences.
+  - Deployment: `Dockerfile` (backend + frontend or multi-service) and `docker-compose.yml` (FastAPI + Next.js + PostgreSQL + optional Redis).
+  - Security Audit & E2E Tests: `tests/test_security_and_e2e.py` verifying cross-user isolation, rate limits, upload validation, account deletion, and full running-website E2E user journey.
+  - Final `README.md` update covering architecture, setup, local run, Docker run, env vars, test commands, and known limitations.
+- **Verification Gate:** `npm run build` (in `frontend/`), full `pytest` suite, and live running-website E2E verification.
+- **Phase-End Update Checklist:**
+  - [ ] Mark Phase 6 `[x] COMPLETE` and record final test/build results in Section 2 & Section 3.

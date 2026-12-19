@@ -1,0 +1,240 @@
+\documentclass[10pt,letterpaper]{article}
+
+% ---------- PACKAGES ----------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[
+    left=0.45in,
+    right=0.45in,
+    top=0.35in,
+    bottom=0.35in
+]{geometry}
+
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{mathpazo}
+
+% ---------- GENERAL FORMATTING ----------
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\linespread{0.92}
+\urlstyle{same}
+\raggedbottom
+
+% ---------- SECTION FORMATTING ----------
+\titleformat{\section}
+{\large\bfseries}
+{}{0em}{}[\titlerule]
+
+\titlespacing{\section}{0pt}{3pt}{2pt}
+
+% ---------- LIST FORMATTING ----------
+\setlist[itemize]{
+    leftmargin=15pt,
+    itemsep=0pt,
+    topsep=1pt,
+    parsep=0pt,
+    partopsep=0pt
+}
+
+% ---------- HYPERLINKS ----------
+\hypersetup{
+    colorlinks=true,
+    urlcolor=black,
+    linkcolor=black
+}
+
+% ---------- DOCUMENT ----------
+\begin{document}
+
+% ==================================================
+% HEADER
+% ==================================================
+
+\begin{center}
+    {\LARGE \textbf{Pranav Illendula}}\\[2pt]
+
+    Hyderabad, India
+    \quad|\quad +91-90323-23525
+    \quad|\quad pranav.illendula@gmail.com\\[2pt]
+
+    \href{https://linkedin.com/in/pranav-illendula2006}
+    {LinkedIn}
+    \quad|\quad
+    \href{https://github.com/pranav-illendula}
+    {GitHub}
+\end{center}
+
+% ==================================================
+% PROFESSIONAL SUMMARY
+% ==================================================
+
+\section*{Professional Summary}
+
+AI and Data Science undergraduate with hands-on experience
+building AI-powered applications, backend services,
+database engineering tools, and deep learning models.
+Proficient in Python, SQL, FastAPI, PyTorch, and Docker,
+with experience in LLM integration, REST API development,
+graph neural networks, and algorithm design. Strong
+foundation in data structures, algorithms, and software
+engineering, demonstrated through independent projects,
+hackathons, and competitive programming.
+
+% ==================================================
+% EDUCATION
+% ==================================================
+
+\section*{Education}
+
+\textbf{Indian Institute of Information Technology,
+Design and Manufacturing Kurnool}
+\hfill Aug 2024 -- May 2028 (Expected)\\[-1pt]
+
+\textit{Bachelor of Technology in Artificial Intelligence
+and Data Science}
+
+% ==================================================
+% TECHNICAL SKILLS
+% ==================================================
+
+\section*{Technical Skills}
+
+\textbf{Programming Languages:} Python, C++, C, SQL\\[1pt]
+\textbf{Backend and Development:} FastAPI, REST APIs, Docker, Docker Compose, Git, GitHub\\[1pt]
+\textbf{AI and Deep Learning:} Large Language Models (LLMs), Gemini API, Prompt Engineering, AI Agents, NLP, Transformers, Multimodal AI, Graph Neural Networks (GNNs), RAG \\[1pt]
+\textbf{Machine Learning:} PyTorch, PyTorch Geometric, TensorFlow/Keras, Scikit-learn, Vision Transformers (ViT), YOLOv8, OpenCV, Hugging Face Transformers, ESM-2\\[1pt]
+\textbf{Databases and Tools:} MySQL, Oracle Database, Redis, SQLite, RDKit, Tkinter, Streamlit\\[1pt]
+\textbf{Computer Science Fundamentals:} Data Structures and Algorithms, Object-Oriented Programming, DBMS
+
+% ==================================================
+% EXPERIENCE
+% ==================================================
+
+\section*{Experience}
+
+\textbf{AI/ML Intern}
+\hfill Feb 2026 -- Jun 2026\\[-1pt]
+
+\textit{Excelerate Organization (Remote)}
+
+\begin{itemize}
+    \item Analyzed digital marketing campaign performance
+    to evaluate acquisition efficiency and cost-effectiveness,
+    identifying high-spend, low-conversion campaigns.
+
+    \item Delivered data-driven recommendations for budget
+    reallocation and improved visitor acquisition efficiency.
+\end{itemize}
+
+% ==================================================
+% PROJECTS
+% ==================================================
+
+\section*{Projects}
+
+% ---------- PROJECT 1 ----------
+\textbf{\href{https://github.com/bathulasairamya/SafeSliceSQL}
+{SafeSliceSQL -- MySQL Database Reduction Tool}}
+\hfill 2026\\[-1pt]
+
+\textit{Python, MySQL, SQL, Graph Algorithms, Tkinter, Pytest}
+\hfill
+\href{https://github.com/bathulasairamya/SafeSliceSQL}
+{\textbf{[GitHub]}}
+
+\begin{itemize}
+    \item Engineered a database reduction tool that creates
+    smaller MySQL datasets under strict row budgets while
+    preserving supported foreign-key relationships through
+    dependency-graph-based selection.
+
+    \item Implemented and compared three sampling strategies:
+    Random-Repair, Referential, and Workload-Aware Sampling,
+    prioritizing query-relevant records using SQL workload
+    analysis, joins, filters, and table dependencies.
+
+    \item Developed an end-to-end pipeline for schema analysis,
+    row selection, database copying, integrity validation,
+    and query-retention evaluation, with automated tests
+    and CI integration.
+\end{itemize}
+
+\vspace{4pt}
+
+% ---------- PROJECT 2 ----------
+\textbf{\href{https://github.com/pranav-illendula/VisiLite-Prototype}
+{VisiLite -- Privacy-Preserving Browser Agent Prototype}}
+\hfill 2026\\[-1pt]
+
+\textit{Python, FastAPI, OCR, DOM Processing, LLMs,
+Chrome Extension, Docker Compose}
+\hfill
+\href{https://github.com/pranav-illendula/VisiLite-Prototype}
+{\textbf{[GitHub]}}
+
+\begin{itemize}
+    \item Developed a browser-agent prototype combining
+    DOM/accessibility-based perception and OCR fallback
+    for webpage understanding and browser automation.
+
+    \item Designed a local privacy gateway with PII detection,
+    tokenization, policy enforcement, and a local token vault
+    to prevent sensitive profile values from entering
+    LLM request payloads.
+
+    \item Implemented an Action Guard to validate structured
+    AI-generated actions, resolve sensitive tokens locally,
+    and enforce safeguards for high-risk browser operations;
+    integrated audit logging and automated tests.
+\end{itemize}
+
+\vspace{4pt}
+
+% ---------- PROJECT 3 ----------
+\textbf{\href{https://github.com/pranav-illendula/Cold-Start-Drug-Target-Interaction-Prediction}
+{Cold-Start Drug--Target Interaction Prediction}}
+\hfill 2026\\[-1pt]
+
+\textit{Python, PyTorch, PyTorch Geometric, GINEConv,
+ESM-2, RDKit, Scikit-learn}
+\hfill
+\href{https://github.com/pranav-illendula/Cold-Start-Drug-Target-Interaction-Prediction}
+{\textbf{[GitHub]}}
+
+\begin{itemize}
+    \item Developed a graph neural network-based drug--target
+    affinity prediction model combining molecular graph
+    representations with frozen ESM-2 protein embeddings.
+
+    \item Implemented residual GINE convolution blocks,
+    graph-level pooling, and adaptive gated fusion to learn
+    drug--protein interactions and predict pIC50 values.
+
+    \item Evaluated model generalization using cold-drug,
+    cold-target, and cold-pair evaluation splits, employing
+    regression metrics including MAE, RMSE, and Pearson
+    correlation.
+\end{itemize}
+
+% ==================================================
+% ACHIEVEMENTS
+% ==================================================
+
+\section*{Achievements \& Activities}
+
+\begin{itemize}
+    \item \textbf{6th Place -- Agentica 2.0 Hackathon},
+    IIIT Sri City: Developed Civility.ai as part of Team ByteBuilders.
+
+    \item \textbf{Competitive Programming:}
+    Solved 500+ problems on CodeChef; achieved a
+    1400+ (2-Star) rating.
+
+    \item \textbf{Contributor}, NEC'24 Basic Track,
+    E-Cell IIT Bombay.
+\end{itemize}
+
+\end{document}

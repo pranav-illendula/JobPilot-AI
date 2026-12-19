@@ -1,0 +1,1 @@
+"""Multi-source job discovery package."""
